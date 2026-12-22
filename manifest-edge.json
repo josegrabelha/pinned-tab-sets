@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Pinned Tab Sets",
+  "short_name": "PinnedTabSets",
+  "version": "1.4.0",
+  "description": "__MSG_appDescription__",
+  "default_locale": "en",
+  "minimum_chrome_version": "91",
+  "icons": {
+    "32": "img/icon-32.png",
+    "48": "img/icon-48.png",
+    "64": "img/icon-64.png",
+    "128": "img/icon-128.png"
+  },
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "action": {
+    "default_icon": {
+      "32": "img/icon-32.png",
+      "48": "img/icon-48.png",
+      "64": "img/icon-64.png",
+      "128": "img/icon-128.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "Pinned Tab Sets"
+  },
+  "background": {
+    "service_worker": "js/service_worker.js",
+    "type": "module"
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "appDescription": {
+    "message": "Zapisuj przypięte karty w nazwanych zestawach i otwieraj je ponownie jednym kliknięciem."
+  },
+  "tabSets": {
+    "message": "Zestawy kart"
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "savePinned": {
+    "message": "Zapisz przypięte karty"
+  },
+  "saveName_one": {
+    "message": "Nazwa dla $1 przypiętej karty..."
+  },
+  "saveName_few": {
+    "message": "Nazwa dla $1 przypiętych kart..."
+  },
+  "saveName_many": {
+    "message": "Nazwa dla $1 przypiętych kart..."
+  },
+  "saveName_other": {
+    "message": "Nazwa dla $1 przypiętych kart..."
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "pinFirst": {
+    "message": "Najpierw przypnij kilka kart"
+  },
+  "search": {
+    "message": "Szukaj po nazwie lub linku"
+  },
+  "searchNone": {
+    "message": "Brak zestawów pasujących do wyszukiwania"
+  },
+  "noSets": {
+    "message": "Nie ma jeszcze zestawów. Nazwij przypięte karty i zapisz je."
+  },
+  "emptyTitle": {
+    "message": "Nie ma jeszcze przypiętych kart"
+  },
+  "emptyText": {
+    "message": "Kliknij kartę prawym przyciskiem myszy i wybierz „Przypnij”, a potem wróć tutaj, aby zapisać pierwszy zestaw."
+  },
+  "tabs_one": {
+    "message": "$1 karta"
+  },
+  "tabs_few": {
+    "message": "$1 karty"
+  },
+  "tabs_many": {
+    "message": "$1 kart"
+  },
+  "tabs_other": {
+    "message": "$1 karty"
+  },
+  "autoload": {
+    "message": "Auto"
+  },
+  "autoloadHint": {
+    "message": "Otwieraj ten zestaw przy uruchamianiu przeglądarki. Możesz włączyć więcej niż jeden."
+  },
+  "drag": {
+    "message": "Przeciągnij, aby zmienić kolejność"
+  },
+  "openReplace": {
+    "message": "Otwórz i zastąp przypięte karty"
+  },
+  "openKeep": {
+    "message": "Otwórz i zachowaj przypięte karty"
+  },
+  "update": {
+    "message": "Zaktualizuj obecnymi przypiętymi kartami"
+  },
+  "updateChanged": {
+    "message": "Przypięto lub zamknięto karty. Kliknij, aby zaktualizować zestaw."
+  },
+  "updateAction": {
+    "message": "Aktualizuj"
+  },
+  "edit": {
+    "message": "Edytuj"
+  },
+  "delete": {
+    "message": "Usuń"
+  },
+  "replaced_one": {
+    "message": "Zastąpiono $1 niezapisaną kartę."
+  },
+  "replaced_few": {
+    "message": "Zastąpiono $1 niezapisane karty."
+  },
+  "replaced_many": {
+    "message": "Zastąpiono $1 niezapisanych kart."
+  },
+  "replaced_other": {
+    "message": "Zastąpiono $1 niezapisanej karty."
+  },
+  "opened_one": {
+    "message": "Otwarto $1 kartę"
+  },
+  "opened_few": {
+    "message": "Otwarto $1 karty"
+  },
+  "opened_many": {
+    "message": "Otwarto $1 kart"
+  },
+  "opened_other": {
+    "message": "Otwarto $1 karty"
+  },
+  "already_one": {
+    "message": "już przypięte: $1"
+  },
+  "already_few": {
+    "message": "już przypięte: $1"
+  },
+  "already_many": {
+    "message": "już przypięte: $1"
+  },
+  "already_other": {
+    "message": "już przypięte: $1"
+  },
+  "failed_one": {
+    "message": "Nie udało się otworzyć $1 karty"
+  },
+  "failed_few": {
+    "message": "Nie udało się otworzyć $1 kart"
+  },
+  "failed_many": {
+    "message": "Nie udało się otworzyć $1 kart"
+  },
+  "failed_other": {
+    "message": "Nie udało się otworzyć $1 karty"
+  },
+  "undo": {
+    "message": "Cofnij"
+  },
+  "dismiss": {
+    "message": "Zamknij"
+  },
+  "editTitle": {
+    "message": "Edytuj zestaw"
+  },
+  "editHint": {
+    "message": "Otwarte karty się nie zmienią."
+  },
+  "name": {
+    "message": "Nazwa"
+  },
+  "color": {
+    "message": "Kolor"
+  },
+  "color_none": {
+    "message": "Bez koloru"
+  },
+  "color_red": {
+    "message": "Czerwony"
+  },
+  "color_orange": {
+    "message": "Pomarańczowy"
+  },
+  "color_yellow": {
+    "message": "Żółty"
+  },
+  "color_green": {
+    "message": "Zielony"
+  },
+  "color_blue": {
+    "message": "Niebieski"
+  },
+  "color_purple": {
+    "message": "Fioletowy"
+  },
+  "editTabs": {
+    "message": "Karty ($1)"
+  },
+  "link": {
+    "message": "Link"
+  },
+  "addLink": {
+    "message": "Dodaj link"
+  },
+  "removeLink": {
+    "message": "Usuń link"
+  },
+  "linkInvalid": {
+    "message": "Wpisz prawidłowy link, np. https://example.com"
+  },
+  "linkRequired": {
+    "message": "Dodaj co najmniej jeden link."
+  },
+  "nameRequired": {
+    "message": "Wpisz nazwę."
+  },
+  "back": {
+    "message": "Wstecz"
+  },
+  "confirmDiscard": {
+    "message": "Odrzucić zmiany?"
+  },
+  "discard": {
+    "message": "Odrzuć"
+  },
+  "updateTitle": {
+    "message": "Zaktualizować „$1”?"
+  },
+  "updateText": {
+    "message": "Zapisane karty ($1) zostaną zastąpione obecnie przypiętymi ($2)."
+  },
+  "updateMixedText": {
+    "message": "Zostaną w nim zapisane wszystkie przypięte karty ($1), także te z zestawów: $2."
+  },
+  "updatedName": {
+    "message": "Zaktualizowano „$1”"
+  },
+  "deleteTitle": {
+    "message": "Usunąć „$1”?"
+  },
+  "deleteText": {
+    "message": "Zapisane karty ($1) zostaną usunięte z listy. Otwarte karty nie zostaną zamknięte."
+  },
+  "replaceTitle": {
+    "message": "Zastąpić „$1”?"
+  },
+  "replaceText": {
+    "message": "Zestaw o tej nazwie już istnieje."
+  },
+  "overwrite": {
+    "message": "Zastąp"
+  },
+  "nothingToSave": {
+    "message": "Nie ma przypiętych kart do zapisania."
+  },
+  "errorQuota": {
+    "message": "Zestaw nie został zapisany, ponieważ przekracza limit pamięci przeglądarki. Zapisz mniej kart lub usuń niepotrzebne zestawy."
+  },
+  "errorSave": {
+    "message": "Nie udało się zapisać zestawu. Spróbuj ponownie."
+  },
+  "theme": {
+    "message": "Motyw"
+  },
+  "system": {
+    "message": "Systemowy"
+  },
+  "light": {
+    "message": "Jasny"
+  },
+  "dark": {
+    "message": "Ciemny"
+  },
+  "menu": {
+    "message": "Menu"
+  },
+  "language": {
+    "message": "Język"
+  },
+  "browser": {
+    "message": "Przeglądarka"
+  },
+  "useBrowserLanguage": {
+    "message": "Użyj języka przeglądarki"
+  },
+  "exportSets": {
+    "message": "Eksportuj zestawy"
+  },
+  "importSets": {
+    "message": "Importuj zestawy"
+  },
+  "reportBug": {
+    "message": "Zgłoś problem"
+  },
+  "exportNone": {
+    "message": "Nie ma zestawów do wyeksportowania."
+  },
+  "exportFailed": {
+    "message": "Nie udało się wyeksportować zestawów. Spróbuj ponownie."
+  },
+  "importFailed": {
+    "message": "Nie udało się zaimportować pliku. Wybierz plik JSON wyeksportowany z Pinned Tab Sets."
+  },
+  "importNone": {
+    "message": "Nie znaleziono prawidłowych zestawów do zaimportowania."
+  },
+  "imported_one": {
+    "message": "Zaimportowano $1 zestaw"
+  },
+  "imported_few": {
+    "message": "Zaimportowano $1 zestawy"
+  },
+  "imported_many": {
+    "message": "Zaimportowano $1 zestawów"
+  },
+  "imported_other": {
+    "message": "Zaimportowano $1 zestawu"
+  },
+  "existed_one": {
+    "message": "już istniało: $1"
+  },
+  "existed_few": {
+    "message": "już istniało: $1"
+  },
+  "existed_many": {
+    "message": "już istniało: $1"
+  },
+  "existed_other": {
+    "message": "już istniało: $1"
+  },
+  "listReplaced_one": {
+    "message": "Zastąpiono $1 zestaw."
+  },
+  "listReplaced_few": {
+    "message": "Zastąpiono $1 zestawy."
+  },
+  "listReplaced_many": {
+    "message": "Zastąpiono $1 zestawów."
+  },
+  "listReplaced_other": {
+    "message": "Zastąpiono $1 zestawu."
+  },
+  "importAskTitle_one": {
+    "message": "Importuj $1 zestaw"
+  },
+  "importAskTitle_few": {
+    "message": "Importuj $1 zestawy"
+  },
+  "importAskTitle_many": {
+    "message": "Importuj $1 zestawów"
+  },
+  "importAskTitle_other": {
+    "message": "Importuj $1 zestawu"
+  },
+  "importAskText_one": {
+    "message": "Na liście jest już $1 zestaw."
+  },
+  "importAskText_few": {
+    "message": "Na liście są już $1 zestawy."
+  },
+  "importAskText_many": {
+    "message": "Na liście jest już $1 zestawów."
+  },
+  "importAskText_other": {
+    "message": "Na liście jest już $1 zestawu."
+  },
+  "addToList": {
+    "message": "Dodaj do listy"
+  },
+  "replaceList": {
+    "message": "Zastąp listę"
+  },
+  "conflictTitle_one": {
+    "message": "$1 zestaw już istnieje"
+  },
+  "conflictTitle_few": {
+    "message": "$1 zestawy już istnieją"
+  },
+  "conflictTitle_many": {
+    "message": "$1 zestawów już istnieje"
+  },
+  "conflictTitle_other": {
+    "message": "$1 zestawu już istnieje"
+  },
+  "conflictText": {
+    "message": "Różnice w tym pliku: $1."
+  },
+  "keepBoth": {
+    "message": "Zachowaj oba"
+  },
+  "importTitle": {
+    "message": "Importuj zestawy"
+  },
+  "importLead": {
+    "message": "Wybierz plik JSON wyeksportowany wcześniej z Pinned Tab Sets."
+  },
+  "importSelect": {
+    "message": "Wybierz plik"
+  },
+  "importChoose": {
+    "message": "Wybierz plik JSON..."
+  },
+  "importWarning": {
+    "message": "Jeśli na liście są już zestawy, możesz dodać do niej te z pliku lub ją zastąpić."
+  },
+  "importOnly": {
+    "message": "Obsługiwane są tylko pliki JSON wyeksportowane z Pinned Tab Sets."
+  },
+  "welcomeTitle": {
+    "message": "Dziękujemy za zainstalowanie Pinned Tab Sets"
+  },
+  "welcomeLead": {
+    "message": "Zapisuj przypięte karty w nazwanych zestawach i otwieraj je ponownie jednym kliknięciem."
+  },
+  "welcomeStep1": {
+    "message": "Przypnij karty, które chcesz trzymać razem"
+  },
+  "welcomeStep1Text": {
+    "message": "Kliknij kartę prawym przyciskiem myszy i wybierz „Przypnij”."
+  },
+  "welcomeStep2": {
+    "message": "Kliknij przycisk Pinned Tab Sets na pasku narzędzi"
+  },
+  "welcomeStep2Text": {
+    "message": "Nazwij przypięte karty i zapisz je jako zestaw. Później otworzysz go jednym kliknięciem. Włącz Auto, aby otwierał się przy uruchamianiu przeglądarki."
+  },
+  "welcomeStep3": {
+    "message": "Nie widzisz przycisku?"
+  },
+  "welcomeStep3Text": {
+    "message": "Kliknij przycisk Rozszerzenia (element układanki) obok paska adresu, a następnie pinezkę obok Pinned Tab Sets."
+  },
+  "welcomeFooter": {
+    "message": "Bez kont i bez śledzenia. Zestawy przechowuje przeglądarka."
+  }
+}

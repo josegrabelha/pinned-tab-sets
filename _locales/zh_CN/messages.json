@@ -1,0 +1,308 @@
+{
+  "appDescription": {
+    "message": "将固定的标签页保存为命名的标签组，一键重新打开。"
+  },
+  "tabSets": {
+    "message": "标签组"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "savePinned": {
+    "message": "保存固定标签页"
+  },
+  "saveName_other": {
+    "message": "为 $1 个固定标签页命名..."
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "pinFirst": {
+    "message": "请先固定一些标签页"
+  },
+  "search": {
+    "message": "按名称或链接搜索"
+  },
+  "searchNone": {
+    "message": "没有匹配的标签组"
+  },
+  "noSets": {
+    "message": "还没有标签组。为固定标签页命名并保存。"
+  },
+  "emptyTitle": {
+    "message": "还没有固定标签页"
+  },
+  "emptyText": {
+    "message": "右键点击标签页并选择“固定”，然后回到这里保存您的第一个标签组。"
+  },
+  "tabs_other": {
+    "message": "$1 个标签页"
+  },
+  "autoload": {
+    "message": "自动"
+  },
+  "autoloadHint": {
+    "message": "浏览器启动时打开此标签组。可以开启多个。"
+  },
+  "drag": {
+    "message": "拖动以重新排序"
+  },
+  "openReplace": {
+    "message": "打开并替换固定标签页"
+  },
+  "openKeep": {
+    "message": "打开并保留固定标签页"
+  },
+  "update": {
+    "message": "用当前固定标签页更新"
+  },
+  "updateChanged": {
+    "message": "您固定或关闭了标签页。点击以更新此标签组。"
+  },
+  "updateAction": {
+    "message": "更新"
+  },
+  "edit": {
+    "message": "编辑"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "replaced_other": {
+    "message": "已替换 $1 个未保存的固定标签页。"
+  },
+  "opened_other": {
+    "message": "已打开 $1 个标签页"
+  },
+  "already_other": {
+    "message": "$1 个已固定"
+  },
+  "failed_other": {
+    "message": "$1 个标签页无法打开"
+  },
+  "undo": {
+    "message": "撤消"
+  },
+  "dismiss": {
+    "message": "关闭"
+  },
+  "editTitle": {
+    "message": "编辑标签组"
+  },
+  "editHint": {
+    "message": "已打开的标签页不会改变。"
+  },
+  "name": {
+    "message": "名称"
+  },
+  "color": {
+    "message": "颜色"
+  },
+  "color_none": {
+    "message": "无颜色"
+  },
+  "color_red": {
+    "message": "红色"
+  },
+  "color_orange": {
+    "message": "橙色"
+  },
+  "color_yellow": {
+    "message": "黄色"
+  },
+  "color_green": {
+    "message": "绿色"
+  },
+  "color_blue": {
+    "message": "蓝色"
+  },
+  "color_purple": {
+    "message": "紫色"
+  },
+  "editTabs": {
+    "message": "标签页 ($1)"
+  },
+  "link": {
+    "message": "链接"
+  },
+  "addLink": {
+    "message": "添加链接"
+  },
+  "removeLink": {
+    "message": "移除链接"
+  },
+  "linkInvalid": {
+    "message": "请输入有效的链接，例如 https://example.com"
+  },
+  "linkRequired": {
+    "message": "请至少添加一个链接。"
+  },
+  "nameRequired": {
+    "message": "请输入名称。"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "confirmDiscard": {
+    "message": "要放弃更改吗？"
+  },
+  "discard": {
+    "message": "放弃"
+  },
+  "updateTitle": {
+    "message": "更新“$1”？"
+  },
+  "updateText": {
+    "message": "已保存的标签页 ($1) 将替换为当前固定的标签页 ($2)。"
+  },
+  "updateMixedText": {
+    "message": "所有固定标签页 ($1) 都会保存到其中，包括来自 $2 的标签页。"
+  },
+  "updatedName": {
+    "message": "“$1”已更新"
+  },
+  "deleteTitle": {
+    "message": "删除“$1”？"
+  },
+  "deleteText": {
+    "message": "已保存的标签页 ($1) 将从列表中移除。已打开的标签页不会关闭。"
+  },
+  "replaceTitle": {
+    "message": "替换“$1”？"
+  },
+  "replaceText": {
+    "message": "已存在同名的标签组。"
+  },
+  "overwrite": {
+    "message": "替换"
+  },
+  "nothingToSave": {
+    "message": "没有可保存的固定标签页。"
+  },
+  "errorQuota": {
+    "message": "标签组超出浏览器的存储限制，未能保存。请减少标签页，或删除不再使用的标签组。"
+  },
+  "errorSave": {
+    "message": "无法保存标签组。请重试。"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "system": {
+    "message": "跟随系统"
+  },
+  "light": {
+    "message": "浅色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "menu": {
+    "message": "菜单"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "browser": {
+    "message": "浏览器"
+  },
+  "useBrowserLanguage": {
+    "message": "使用浏览器语言"
+  },
+  "exportSets": {
+    "message": "导出标签组"
+  },
+  "importSets": {
+    "message": "导入标签组"
+  },
+  "reportBug": {
+    "message": "报告问题"
+  },
+  "exportNone": {
+    "message": "没有可导出的标签组。"
+  },
+  "exportFailed": {
+    "message": "无法导出标签组。请重试。"
+  },
+  "importFailed": {
+    "message": "无法导入该文件。请选择从 Pinned Tab Sets 导出的 JSON 文件。"
+  },
+  "importNone": {
+    "message": "未找到可导入的有效标签组。"
+  },
+  "imported_other": {
+    "message": "已导入 $1 个标签组"
+  },
+  "existed_other": {
+    "message": "$1 个已存在"
+  },
+  "listReplaced_other": {
+    "message": "已替换 $1 个标签组。"
+  },
+  "importAskTitle_other": {
+    "message": "导入 $1 个标签组"
+  },
+  "importAskText_other": {
+    "message": "您的列表中已有 $1 个标签组。"
+  },
+  "addToList": {
+    "message": "添加到列表"
+  },
+  "replaceList": {
+    "message": "替换列表"
+  },
+  "conflictTitle_other": {
+    "message": "$1 个标签组已存在"
+  },
+  "conflictText": {
+    "message": "此文件中的内容不同：$1"
+  },
+  "keepBoth": {
+    "message": "保留两者"
+  },
+  "importTitle": {
+    "message": "导入标签组"
+  },
+  "importLead": {
+    "message": "请选择之前从 Pinned Tab Sets 导出的 JSON 文件。"
+  },
+  "importSelect": {
+    "message": "选择文件"
+  },
+  "importChoose": {
+    "message": "选择 JSON 文件..."
+  },
+  "importWarning": {
+    "message": "如果列表中已有标签组，您可以将这些添加到列表，或替换整个列表。"
+  },
+  "importOnly": {
+    "message": "仅支持从 Pinned Tab Sets 导出的 JSON 文件。"
+  },
+  "welcomeTitle": {
+    "message": "感谢您安装 Pinned Tab Sets"
+  },
+  "welcomeLead": {
+    "message": "将固定的标签页保存为命名的标签组，一键重新打开。"
+  },
+  "welcomeStep1": {
+    "message": "固定您想放在一起的标签页"
+  },
+  "welcomeStep1Text": {
+    "message": "右键点击标签页并选择“固定”。"
+  },
+  "welcomeStep2": {
+    "message": "点击工具栏中的 Pinned Tab Sets 按钮"
+  },
+  "welcomeStep2Text": {
+    "message": "为固定标签页命名并保存为标签组，之后即可一键打开。开启“自动”后，浏览器启动时会打开该标签组。"
+  },
+  "welcomeStep3": {
+    "message": "没有看到按钮？"
+  },
+  "welcomeStep3Text": {
+    "message": "点击地址栏附近的扩展程序按钮（拼图图标），然后点击 Pinned Tab Sets 旁边的图钉。"
+  },
+  "welcomeFooter": {
+    "message": "无需账号，也没有跟踪。标签组由浏览器保存。"
+  }
+}

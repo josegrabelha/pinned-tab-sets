@@ -1,0 +1,344 @@
+{
+  "appDescription": {
+    "message": "Enregistrez vos onglets épinglés dans des groupes nommés et rouvrez-les en un clic."
+  },
+  "tabSets": {
+    "message": "Groupes d’onglets"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "savePinned": {
+    "message": "Enregistrer les onglets épinglés"
+  },
+  "saveName_one": {
+    "message": "Nom pour $1 onglet épinglé..."
+  },
+  "saveName_other": {
+    "message": "Nom pour $1 onglets épinglés..."
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "pinFirst": {
+    "message": "Épinglez d’abord des onglets"
+  },
+  "search": {
+    "message": "Rechercher par nom ou lien"
+  },
+  "searchNone": {
+    "message": "Aucun groupe ne correspond à la recherche"
+  },
+  "noSets": {
+    "message": "Aucun groupe pour l’instant. Donnez un nom à vos onglets épinglés et enregistrez-les."
+  },
+  "emptyTitle": {
+    "message": "Aucun onglet épinglé pour l’instant"
+  },
+  "emptyText": {
+    "message": "Faites un clic droit sur un onglet et choisissez « Épingler », puis revenez ici pour enregistrer votre premier groupe."
+  },
+  "tabs_one": {
+    "message": "$1 onglet"
+  },
+  "tabs_other": {
+    "message": "$1 onglets"
+  },
+  "autoload": {
+    "message": "Auto"
+  },
+  "autoloadHint": {
+    "message": "Ouvrir ce groupe au démarrage du navigateur. Vous pouvez en activer plusieurs."
+  },
+  "drag": {
+    "message": "Faire glisser pour réorganiser"
+  },
+  "openReplace": {
+    "message": "Ouvrir et remplacer les onglets épinglés"
+  },
+  "openKeep": {
+    "message": "Ouvrir et garder les onglets épinglés"
+  },
+  "update": {
+    "message": "Mettre à jour avec les onglets épinglés actuels"
+  },
+  "updateChanged": {
+    "message": "Vous avez épinglé ou fermé des onglets. Cliquez pour mettre à jour ce groupe."
+  },
+  "updateAction": {
+    "message": "Mettre à jour"
+  },
+  "edit": {
+    "message": "Modifier"
+  },
+  "delete": {
+    "message": "Supprimer"
+  },
+  "replaced_one": {
+    "message": "$1 onglet non enregistré a été remplacé."
+  },
+  "replaced_other": {
+    "message": "$1 onglets non enregistrés ont été remplacés."
+  },
+  "opened_one": {
+    "message": "$1 onglet ouvert"
+  },
+  "opened_other": {
+    "message": "$1 onglets ouverts"
+  },
+  "already_one": {
+    "message": "$1 déjà épinglé"
+  },
+  "already_other": {
+    "message": "$1 déjà épinglés"
+  },
+  "failed_one": {
+    "message": "$1 onglet n’a pas pu être ouvert"
+  },
+  "failed_other": {
+    "message": "$1 onglets n’ont pas pu être ouverts"
+  },
+  "undo": {
+    "message": "Annuler"
+  },
+  "dismiss": {
+    "message": "Fermer"
+  },
+  "editTitle": {
+    "message": "Modifier le groupe"
+  },
+  "editHint": {
+    "message": "Les onglets ouverts ne changent pas."
+  },
+  "name": {
+    "message": "Nom"
+  },
+  "color": {
+    "message": "Couleur"
+  },
+  "color_none": {
+    "message": "Aucune couleur"
+  },
+  "color_red": {
+    "message": "Rouge"
+  },
+  "color_orange": {
+    "message": "Orange"
+  },
+  "color_yellow": {
+    "message": "Jaune"
+  },
+  "color_green": {
+    "message": "Vert"
+  },
+  "color_blue": {
+    "message": "Bleu"
+  },
+  "color_purple": {
+    "message": "Violet"
+  },
+  "editTabs": {
+    "message": "Onglets ($1)"
+  },
+  "link": {
+    "message": "Lien"
+  },
+  "addLink": {
+    "message": "Ajouter un lien"
+  },
+  "removeLink": {
+    "message": "Supprimer le lien"
+  },
+  "linkInvalid": {
+    "message": "Saisissez un lien valide, par exemple https://example.com"
+  },
+  "linkRequired": {
+    "message": "Ajoutez au moins un lien."
+  },
+  "nameRequired": {
+    "message": "Saisissez un nom."
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "confirmDiscard": {
+    "message": "Abandonner les modifications ?"
+  },
+  "discard": {
+    "message": "Abandonner"
+  },
+  "updateTitle": {
+    "message": "Mettre à jour « $1 » ?"
+  },
+  "updateText": {
+    "message": "Les onglets enregistrés ($1) seront remplacés par ceux épinglés actuellement ($2)."
+  },
+  "updateMixedText": {
+    "message": "Tous les onglets épinglés ($1) y seront enregistrés, y compris ceux de $2."
+  },
+  "updatedName": {
+    "message": "« $1 » mis à jour"
+  },
+  "deleteTitle": {
+    "message": "Supprimer « $1 » ?"
+  },
+  "deleteText": {
+    "message": "Les onglets enregistrés ($1) seront retirés de la liste. Les onglets ouverts ne sont pas fermés."
+  },
+  "replaceTitle": {
+    "message": "Remplacer « $1 » ?"
+  },
+  "replaceText": {
+    "message": "Un groupe porte déjà ce nom."
+  },
+  "overwrite": {
+    "message": "Remplacer"
+  },
+  "nothingToSave": {
+    "message": "Il n’y a aucun onglet épinglé à enregistrer."
+  },
+  "errorQuota": {
+    "message": "Ce groupe n’a pas été enregistré, car il dépasse la limite de stockage du navigateur. Enregistrez moins d’onglets ou supprimez les groupes devenus inutiles."
+  },
+  "errorSave": {
+    "message": "Impossible d’enregistrer le groupe. Veuillez réessayer."
+  },
+  "theme": {
+    "message": "Thème"
+  },
+  "system": {
+    "message": "Système"
+  },
+  "light": {
+    "message": "Clair"
+  },
+  "dark": {
+    "message": "Sombre"
+  },
+  "menu": {
+    "message": "Menu"
+  },
+  "language": {
+    "message": "Langue"
+  },
+  "browser": {
+    "message": "Navigateur"
+  },
+  "useBrowserLanguage": {
+    "message": "Utiliser la langue du navigateur"
+  },
+  "exportSets": {
+    "message": "Exporter les groupes"
+  },
+  "importSets": {
+    "message": "Importer des groupes"
+  },
+  "reportBug": {
+    "message": "Signaler un problème"
+  },
+  "exportNone": {
+    "message": "Il n’y a aucun groupe à exporter."
+  },
+  "exportFailed": {
+    "message": "Impossible d’exporter les groupes. Veuillez réessayer."
+  },
+  "importFailed": {
+    "message": "Impossible d’importer le fichier. Choisissez un fichier JSON exporté depuis Pinned Tab Sets."
+  },
+  "importNone": {
+    "message": "Aucun groupe valide à importer."
+  },
+  "imported_one": {
+    "message": "$1 groupe importé"
+  },
+  "imported_other": {
+    "message": "$1 groupes importés"
+  },
+  "existed_one": {
+    "message": "$1 existait déjà"
+  },
+  "existed_other": {
+    "message": "$1 existaient déjà"
+  },
+  "listReplaced_one": {
+    "message": "$1 groupe a été remplacé."
+  },
+  "listReplaced_other": {
+    "message": "$1 groupes ont été remplacés."
+  },
+  "importAskTitle_one": {
+    "message": "Importer $1 groupe"
+  },
+  "importAskTitle_other": {
+    "message": "Importer $1 groupes"
+  },
+  "importAskText_one": {
+    "message": "Votre liste contient déjà $1 groupe."
+  },
+  "importAskText_other": {
+    "message": "Votre liste contient déjà $1 groupes."
+  },
+  "addToList": {
+    "message": "Ajouter à la liste"
+  },
+  "replaceList": {
+    "message": "Remplacer la liste"
+  },
+  "conflictTitle_one": {
+    "message": "$1 groupe existe déjà"
+  },
+  "conflictTitle_other": {
+    "message": "$1 groupes existent déjà"
+  },
+  "conflictText": {
+    "message": "Différent dans ce fichier : $1."
+  },
+  "keepBoth": {
+    "message": "Garder les deux"
+  },
+  "importTitle": {
+    "message": "Importer des groupes"
+  },
+  "importLead": {
+    "message": "Choisissez le fichier JSON exporté depuis Pinned Tab Sets."
+  },
+  "importSelect": {
+    "message": "Sélectionnez votre fichier"
+  },
+  "importChoose": {
+    "message": "Choisir un fichier JSON..."
+  },
+  "importWarning": {
+    "message": "Si votre liste contient déjà des groupes, vous pourrez y ajouter ceux-ci ou la remplacer."
+  },
+  "importOnly": {
+    "message": "Seuls les fichiers JSON exportés depuis Pinned Tab Sets sont acceptés."
+  },
+  "welcomeTitle": {
+    "message": "Merci d’avoir installé Pinned Tab Sets"
+  },
+  "welcomeLead": {
+    "message": "Enregistrez vos onglets épinglés dans des groupes nommés et rouvrez-les en un clic."
+  },
+  "welcomeStep1": {
+    "message": "Épinglez les onglets à garder ensemble"
+  },
+  "welcomeStep1Text": {
+    "message": "Faites un clic droit sur un onglet et choisissez « Épingler »."
+  },
+  "welcomeStep2": {
+    "message": "Cliquez sur le bouton Pinned Tab Sets dans la barre d’outils"
+  },
+  "welcomeStep2Text": {
+    "message": "Donnez un nom à vos onglets épinglés et enregistrez-les dans un groupe. Ensuite, ouvrez le groupe en un clic. Activez Auto pour l’ouvrir au démarrage du navigateur."
+  },
+  "welcomeStep3": {
+    "message": "Vous ne voyez pas le bouton ?"
+  },
+  "welcomeStep3Text": {
+    "message": "Cliquez sur le bouton Extensions (pièce de puzzle) près de la barre d’adresse, puis sur l’épingle à côté de Pinned Tab Sets."
+  },
+  "welcomeFooter": {
+    "message": "Aucun compte, aucun suivi. Vos groupes sont stockés par votre navigateur."
+  }
+}

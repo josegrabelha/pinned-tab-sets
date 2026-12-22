@@ -1,0 +1,344 @@
+{
+  "appDescription": {
+    "message": "Salve suas abas fixadas em conjuntos com nome e abra tudo de novo com um clique."
+  },
+  "tabSets": {
+    "message": "Conjuntos de abas"
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "savePinned": {
+    "message": "Salvar abas fixadas"
+  },
+  "saveName_one": {
+    "message": "Nome para $1 aba fixada..."
+  },
+  "saveName_other": {
+    "message": "Nome para $1 abas fixadas..."
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "pinFirst": {
+    "message": "Fixe algumas abas primeiro"
+  },
+  "search": {
+    "message": "Buscar por nome ou link"
+  },
+  "searchNone": {
+    "message": "Nenhum conjunto encontrado"
+  },
+  "noSets": {
+    "message": "Nenhum conjunto ainda. Dê um nome às suas abas fixadas e salve."
+  },
+  "emptyTitle": {
+    "message": "Nenhuma aba fixada ainda"
+  },
+  "emptyText": {
+    "message": "Clique com o botão direito em uma aba e escolha “Fixar”. Depois volte aqui para salvar seu primeiro conjunto."
+  },
+  "tabs_one": {
+    "message": "$1 aba"
+  },
+  "tabs_other": {
+    "message": "$1 abas"
+  },
+  "autoload": {
+    "message": "Auto"
+  },
+  "autoloadHint": {
+    "message": "Abrir este conjunto quando o navegador iniciar. Você pode ligar mais de um."
+  },
+  "drag": {
+    "message": "Arraste para reordenar"
+  },
+  "openReplace": {
+    "message": "Abrir e trocar as abas fixadas"
+  },
+  "openKeep": {
+    "message": "Abrir e manter as abas fixadas"
+  },
+  "update": {
+    "message": "Atualizar com as abas fixadas atuais"
+  },
+  "updateChanged": {
+    "message": "Você fixou ou fechou abas. Clique para atualizar este conjunto."
+  },
+  "updateAction": {
+    "message": "Atualizar"
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "delete": {
+    "message": "Excluir"
+  },
+  "replaced_one": {
+    "message": "$1 aba não salva foi trocada."
+  },
+  "replaced_other": {
+    "message": "$1 abas não salvas foram trocadas."
+  },
+  "opened_one": {
+    "message": "$1 aba aberta"
+  },
+  "opened_other": {
+    "message": "$1 abas abertas"
+  },
+  "already_one": {
+    "message": "$1 já estava fixada"
+  },
+  "already_other": {
+    "message": "$1 já estavam fixadas"
+  },
+  "failed_one": {
+    "message": "$1 aba não pôde ser aberta"
+  },
+  "failed_other": {
+    "message": "$1 abas não puderam ser abertas"
+  },
+  "undo": {
+    "message": "Desfazer"
+  },
+  "dismiss": {
+    "message": "Dispensar"
+  },
+  "editTitle": {
+    "message": "Editar conjunto"
+  },
+  "editHint": {
+    "message": "As abas abertas não mudam."
+  },
+  "name": {
+    "message": "Nome"
+  },
+  "color": {
+    "message": "Cor"
+  },
+  "color_none": {
+    "message": "Sem cor"
+  },
+  "color_red": {
+    "message": "Vermelho"
+  },
+  "color_orange": {
+    "message": "Laranja"
+  },
+  "color_yellow": {
+    "message": "Amarelo"
+  },
+  "color_green": {
+    "message": "Verde"
+  },
+  "color_blue": {
+    "message": "Azul"
+  },
+  "color_purple": {
+    "message": "Roxo"
+  },
+  "editTabs": {
+    "message": "Abas ($1)"
+  },
+  "link": {
+    "message": "Link"
+  },
+  "addLink": {
+    "message": "Adicionar link"
+  },
+  "removeLink": {
+    "message": "Remover link"
+  },
+  "linkInvalid": {
+    "message": "Digite um link válido, como https://example.com"
+  },
+  "linkRequired": {
+    "message": "Adicione pelo menos um link."
+  },
+  "nameRequired": {
+    "message": "Digite um nome."
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "confirmDiscard": {
+    "message": "Descartar as alterações?"
+  },
+  "discard": {
+    "message": "Descartar"
+  },
+  "updateTitle": {
+    "message": "Atualizar “$1”?"
+  },
+  "updateText": {
+    "message": "As abas salvas ($1) serão trocadas pelas que estão fixadas agora ($2)."
+  },
+  "updateMixedText": {
+    "message": "Todas as abas fixadas ($1) serão salvas nele, incluindo as de $2."
+  },
+  "updatedName": {
+    "message": "“$1” atualizado"
+  },
+  "deleteTitle": {
+    "message": "Excluir “$1”?"
+  },
+  "deleteText": {
+    "message": "As abas salvas ($1) sairão da lista. As abas abertas não são fechadas."
+  },
+  "replaceTitle": {
+    "message": "Substituir “$1”?"
+  },
+  "replaceText": {
+    "message": "Já existe um conjunto com este nome."
+  },
+  "overwrite": {
+    "message": "Substituir"
+  },
+  "nothingToSave": {
+    "message": "Não há abas fixadas para salvar."
+  },
+  "errorQuota": {
+    "message": "O conjunto não foi salvo porque passa do limite de armazenamento do navegador. Salve menos abas ou exclua conjuntos que não usa mais."
+  },
+  "errorSave": {
+    "message": "Não foi possível salvar o conjunto. Tente novamente."
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Escuro"
+  },
+  "menu": {
+    "message": "Menu"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "browser": {
+    "message": "Navegador"
+  },
+  "useBrowserLanguage": {
+    "message": "Usar o idioma do navegador"
+  },
+  "exportSets": {
+    "message": "Exportar conjuntos"
+  },
+  "importSets": {
+    "message": "Importar conjuntos"
+  },
+  "reportBug": {
+    "message": "Relatar um problema"
+  },
+  "exportNone": {
+    "message": "Não há conjuntos para exportar."
+  },
+  "exportFailed": {
+    "message": "Não foi possível exportar os conjuntos. Tente novamente."
+  },
+  "importFailed": {
+    "message": "Não foi possível importar o arquivo. Escolha um arquivo JSON exportado do Pinned Tab Sets."
+  },
+  "importNone": {
+    "message": "Nenhum conjunto válido foi encontrado para importar."
+  },
+  "imported_one": {
+    "message": "$1 conjunto importado"
+  },
+  "imported_other": {
+    "message": "$1 conjuntos importados"
+  },
+  "existed_one": {
+    "message": "$1 já existia"
+  },
+  "existed_other": {
+    "message": "$1 já existiam"
+  },
+  "listReplaced_one": {
+    "message": "$1 conjunto foi substituído."
+  },
+  "listReplaced_other": {
+    "message": "$1 conjuntos foram substituídos."
+  },
+  "importAskTitle_one": {
+    "message": "Importar $1 conjunto"
+  },
+  "importAskTitle_other": {
+    "message": "Importar $1 conjuntos"
+  },
+  "importAskText_one": {
+    "message": "Você já tem $1 conjunto na lista."
+  },
+  "importAskText_other": {
+    "message": "Você já tem $1 conjuntos na lista."
+  },
+  "addToList": {
+    "message": "Adicionar à lista"
+  },
+  "replaceList": {
+    "message": "Substituir a lista"
+  },
+  "conflictTitle_one": {
+    "message": "$1 conjunto já existe"
+  },
+  "conflictTitle_other": {
+    "message": "$1 conjuntos já existem"
+  },
+  "conflictText": {
+    "message": "Diferente neste arquivo: $1."
+  },
+  "keepBoth": {
+    "message": "Manter os dois"
+  },
+  "importTitle": {
+    "message": "Importar conjuntos"
+  },
+  "importLead": {
+    "message": "Escolha o arquivo JSON que você exportou do Pinned Tab Sets."
+  },
+  "importSelect": {
+    "message": "Selecione o arquivo"
+  },
+  "importChoose": {
+    "message": "Escolher arquivo JSON..."
+  },
+  "importWarning": {
+    "message": "Se a sua lista já tiver conjuntos, você poderá adicionar estes a ela ou substituí-la."
+  },
+  "importOnly": {
+    "message": "Só funcionam arquivos JSON exportados do Pinned Tab Sets."
+  },
+  "welcomeTitle": {
+    "message": "Obrigado por instalar o Pinned Tab Sets"
+  },
+  "welcomeLead": {
+    "message": "Salve suas abas fixadas em conjuntos com nome e abra tudo de novo com um clique."
+  },
+  "welcomeStep1": {
+    "message": "Fixe as abas que você quer manter juntas"
+  },
+  "welcomeStep1Text": {
+    "message": "Clique com o botão direito em uma aba e escolha “Fixar”."
+  },
+  "welcomeStep2": {
+    "message": "Clique no botão do Pinned Tab Sets na barra de ferramentas"
+  },
+  "welcomeStep2Text": {
+    "message": "Dê um nome às abas fixadas e salve como um conjunto. Depois, abra o conjunto com um clique. Ligue o Auto para abri-lo quando o navegador iniciar."
+  },
+  "welcomeStep3": {
+    "message": "Não encontrou o botão?"
+  },
+  "welcomeStep3Text": {
+    "message": "Clique no botão Extensões (peça de quebra-cabeça) perto da barra de endereço e depois no alfinete ao lado de Pinned Tab Sets."
+  },
+  "welcomeFooter": {
+    "message": "Sem contas e sem rastreamento. Seus conjuntos ficam guardados pelo navegador."
+  }
+}

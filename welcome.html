@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pinned Tab Sets</title>
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" sizes="16x16" href="img/icon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      font: 16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color: #111;
+      background: #fff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      body {
+        color: #eaeaf0;
+        background: #0b0d12;
+      }
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    header img {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px
+    }
+
+    header .brand {
+      font-weight: 700
+    }
+
+
+
+    .card {
+      border: 1px solid rgba(17, 17, 17, .08);
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .card {
+        border-color: rgba(255, 255, 255, .12);
+        background: #0f131d;
+      }
+    }
+
+    .center {
+      text-align: center
+    }
+
+    h1 {
+      margin: 10px 0 8px;
+      font-size: 28px;
+      line-height: 1.2
+    }
+
+    p.lead {
+      margin: 0 0 16px;
+      opacity: .85
+    }
+
+    .tiplist {
+      display: grid;
+      gap: 12px;
+      margin-top: 14px
+    }
+
+    .tip {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 10px;
+      align-items: center;
+      padding: 12px;
+      border: 1px solid rgba(17, 17, 17, .08);
+      border-radius: 12px
+    }
+
+
+    @media (prefers-color-scheme: dark) {
+      .tip {
+        border-color: rgba(255, 255, 255, .12);
+        background: #0b1221;
+      }
+    }
+
+    .ico {
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background: rgba(17, 17, 17, .06)
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .ico {
+        background: rgba(255, 255, 255, .06)
+      }
+    }
+
+    .ico img {
+      width: 20px;
+      height: 20px;
+      border-radius: 4px
+    }
+
+    .ico svg {
+      width: 18px;
+      height: 18px
+    }
+
+    .muted {
+      opacity: .8
+    }
+
+    footer {
+      margin-top: 18px;
+      text-align: center;
+      opacity: .75;
+      font-size: 14px
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <img src="img/icon-128.png" alt="" />
+      <div class="brand">Pinned Tab Sets</div>
+    </header>
+
+    <main class="card">
+      <div class="center">
+        <h1 data-i18n="welcomeTitle">Thank you for installing Pinned Tab Sets</h1>
+        <p class="lead" data-i18n="welcomeLead">Save your pinned tabs as named sets and reload them in one click.</p>
+      </div>
+
+      <div class="tiplist">
+        <div class="tip">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M9 4v6l-2 4v2h10v-2l-2 -4v-6" />
+              <path d="M12 16l0 5" />
+              <path d="M8 4l8 0" />
+            </svg>
+          </div>
+          <div>
+            <strong data-i18n="welcomeStep1">Pin the tabs you want to keep together</strong>
+            <div class="muted" data-i18n="welcomeStep1Text">Right-click a tab and choose “Pin”.</div>
+          </div>
+        </div>
+
+        <div class="tip">
+          <div class="ico" aria-hidden="true">
+            <img src="img/icon-32.png" alt="" />
+          </div>
+          <div>
+            <strong data-i18n="welcomeStep2">Click the Pinned Tab Sets button in your toolbar</strong>
+            <div class="muted" data-i18n="welcomeStep2Text">Give your pinned tabs a name and save them as a set. Later, open the set in one click. Turn on Autoload to open it when the browser starts.</div>
+          </div>
+        </div>
+
+        <div class="tip">
+          <div class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M4 7h3a1 1 0 0 0 1 -1v-1a2 2 0 0 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 0 1 1h1a2 2 0 0 1 0 4h-1a1 1 0 0 0 -1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-1a2 2 0 0 0 -4 0v1a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h1a2 2 0 0 0 0 -4h-1a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1" />
+            </svg>
+          </div>
+          <div>
+            <strong data-i18n="welcomeStep3">Don’t see the button?</strong>
+            <div class="muted" data-i18n="welcomeStep3Text">Click the Extensions button (puzzle piece) near the address bar, then click the pin next to Pinned Tab Sets.</div>
+          </div>
+        </div>
+      </div>
+
+      <footer data-i18n="welcomeFooter">No accounts and no tracking. Your sets are stored by your browser.</footer>
+    </main>
+  </div>
+  <script type="module" src="js/welcome.js"></script>
+</body>
+
+</html>

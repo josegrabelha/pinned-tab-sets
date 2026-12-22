@@ -1,0 +1,416 @@
+{
+  "appDescription": {
+    "message": "Сохраняйте закреплённые вкладки в наборы с названиями и открывайте их одним щелчком."
+  },
+  "tabSets": {
+    "message": "Наборы вкладок"
+  },
+  "save": {
+    "message": "Сохранить"
+  },
+  "savePinned": {
+    "message": "Сохранить закреплённые"
+  },
+  "saveName_one": {
+    "message": "Название для $1 закреплённой вкладки..."
+  },
+  "saveName_few": {
+    "message": "Название для $1 закреплённых вкладок..."
+  },
+  "saveName_many": {
+    "message": "Название для $1 закреплённых вкладок..."
+  },
+  "saveName_other": {
+    "message": "Название для $1 закреплённых вкладок..."
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "pinFirst": {
+    "message": "Сначала закрепите вкладки"
+  },
+  "search": {
+    "message": "Поиск по названию или ссылке"
+  },
+  "searchNone": {
+    "message": "Подходящих наборов не найдено"
+  },
+  "noSets": {
+    "message": "Наборов пока нет. Дайте название закреплённым вкладкам и сохраните их."
+  },
+  "emptyTitle": {
+    "message": "Закреплённых вкладок пока нет"
+  },
+  "emptyText": {
+    "message": "Щёлкните вкладку правой кнопкой мыши и выберите «Закрепить», затем вернитесь сюда, чтобы сохранить первый набор."
+  },
+  "tabs_one": {
+    "message": "$1 вкладка"
+  },
+  "tabs_few": {
+    "message": "$1 вкладки"
+  },
+  "tabs_many": {
+    "message": "$1 вкладок"
+  },
+  "tabs_other": {
+    "message": "$1 вкладки"
+  },
+  "autoload": {
+    "message": "Авто"
+  },
+  "autoloadHint": {
+    "message": "Открывать этот набор при запуске браузера. Можно включить несколько."
+  },
+  "drag": {
+    "message": "Перетащите, чтобы изменить порядок"
+  },
+  "openReplace": {
+    "message": "Открыть и заменить закреплённые вкладки"
+  },
+  "openKeep": {
+    "message": "Открыть и оставить закреплённые вкладки"
+  },
+  "update": {
+    "message": "Обновить текущими закреплёнными вкладками"
+  },
+  "updateChanged": {
+    "message": "Вы закрепили или закрыли вкладки. Нажмите, чтобы обновить набор."
+  },
+  "updateAction": {
+    "message": "Обновить"
+  },
+  "edit": {
+    "message": "Изменить"
+  },
+  "delete": {
+    "message": "Удалить"
+  },
+  "replaced_one": {
+    "message": "Заменена $1 несохранённая вкладка."
+  },
+  "replaced_few": {
+    "message": "Заменены $1 несохранённые вкладки."
+  },
+  "replaced_many": {
+    "message": "Заменено $1 несохранённых вкладок."
+  },
+  "replaced_other": {
+    "message": "Заменено $1 несохранённой вкладки."
+  },
+  "opened_one": {
+    "message": "Открыта $1 вкладка"
+  },
+  "opened_few": {
+    "message": "Открыты $1 вкладки"
+  },
+  "opened_many": {
+    "message": "Открыто $1 вкладок"
+  },
+  "opened_other": {
+    "message": "Открыто $1 вкладки"
+  },
+  "already_one": {
+    "message": "уже закреплено: $1"
+  },
+  "already_few": {
+    "message": "уже закреплено: $1"
+  },
+  "already_many": {
+    "message": "уже закреплено: $1"
+  },
+  "already_other": {
+    "message": "уже закреплено: $1"
+  },
+  "failed_one": {
+    "message": "Не удалось открыть $1 вкладку"
+  },
+  "failed_few": {
+    "message": "Не удалось открыть $1 вкладки"
+  },
+  "failed_many": {
+    "message": "Не удалось открыть $1 вкладок"
+  },
+  "failed_other": {
+    "message": "Не удалось открыть $1 вкладки"
+  },
+  "undo": {
+    "message": "Отменить"
+  },
+  "dismiss": {
+    "message": "Закрыть"
+  },
+  "editTitle": {
+    "message": "Изменить набор"
+  },
+  "editHint": {
+    "message": "Открытые вкладки не изменятся."
+  },
+  "name": {
+    "message": "Название"
+  },
+  "color": {
+    "message": "Цвет"
+  },
+  "color_none": {
+    "message": "Без цвета"
+  },
+  "color_red": {
+    "message": "Красный"
+  },
+  "color_orange": {
+    "message": "Оранжевый"
+  },
+  "color_yellow": {
+    "message": "Жёлтый"
+  },
+  "color_green": {
+    "message": "Зелёный"
+  },
+  "color_blue": {
+    "message": "Синий"
+  },
+  "color_purple": {
+    "message": "Фиолетовый"
+  },
+  "editTabs": {
+    "message": "Вкладки ($1)"
+  },
+  "link": {
+    "message": "Ссылка"
+  },
+  "addLink": {
+    "message": "Добавить ссылку"
+  },
+  "removeLink": {
+    "message": "Удалить ссылку"
+  },
+  "linkInvalid": {
+    "message": "Введите правильную ссылку, например https://example.com"
+  },
+  "linkRequired": {
+    "message": "Добавьте хотя бы одну ссылку."
+  },
+  "nameRequired": {
+    "message": "Введите название."
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "confirmDiscard": {
+    "message": "Отменить изменения?"
+  },
+  "discard": {
+    "message": "Не сохранять"
+  },
+  "updateTitle": {
+    "message": "Обновить «$1»?"
+  },
+  "updateText": {
+    "message": "Сохранённые вкладки ($1) будут заменены закреплёнными сейчас ($2)."
+  },
+  "updateMixedText": {
+    "message": "В нём будут сохранены все закреплённые вкладки ($1), включая вкладки из наборов: $2."
+  },
+  "updatedName": {
+    "message": "Набор «$1» обновлён"
+  },
+  "deleteTitle": {
+    "message": "Удалить «$1»?"
+  },
+  "deleteText": {
+    "message": "Сохранённые вкладки ($1) будут удалены из списка. Открытые вкладки не закроются."
+  },
+  "replaceTitle": {
+    "message": "Заменить «$1»?"
+  },
+  "replaceText": {
+    "message": "Набор с таким названием уже есть."
+  },
+  "overwrite": {
+    "message": "Заменить"
+  },
+  "nothingToSave": {
+    "message": "Нет закреплённых вкладок для сохранения."
+  },
+  "errorQuota": {
+    "message": "Набор не сохранён, так как превышен лимит хранилища браузера. Сохраните меньше вкладок или удалите ненужные наборы."
+  },
+  "errorSave": {
+    "message": "Не удалось сохранить набор. Попробуйте ещё раз."
+  },
+  "theme": {
+    "message": "Тема"
+  },
+  "system": {
+    "message": "Системная"
+  },
+  "light": {
+    "message": "Светлая"
+  },
+  "dark": {
+    "message": "Тёмная"
+  },
+  "menu": {
+    "message": "Меню"
+  },
+  "language": {
+    "message": "Язык"
+  },
+  "browser": {
+    "message": "Браузер"
+  },
+  "useBrowserLanguage": {
+    "message": "Использовать язык браузера"
+  },
+  "exportSets": {
+    "message": "Экспорт наборов"
+  },
+  "importSets": {
+    "message": "Импорт наборов"
+  },
+  "reportBug": {
+    "message": "Сообщить о проблеме"
+  },
+  "exportNone": {
+    "message": "Нет наборов для экспорта."
+  },
+  "exportFailed": {
+    "message": "Не удалось экспортировать наборы. Попробуйте ещё раз."
+  },
+  "importFailed": {
+    "message": "Не удалось импортировать файл. Выберите файл JSON, экспортированный из Pinned Tab Sets."
+  },
+  "importNone": {
+    "message": "Не найдено подходящих наборов для импорта."
+  },
+  "imported_one": {
+    "message": "Импортирован $1 набор"
+  },
+  "imported_few": {
+    "message": "Импортированы $1 набора"
+  },
+  "imported_many": {
+    "message": "Импортировано $1 наборов"
+  },
+  "imported_other": {
+    "message": "Импортировано $1 набора"
+  },
+  "existed_one": {
+    "message": "уже было: $1"
+  },
+  "existed_few": {
+    "message": "уже было: $1"
+  },
+  "existed_many": {
+    "message": "уже было: $1"
+  },
+  "existed_other": {
+    "message": "уже было: $1"
+  },
+  "listReplaced_one": {
+    "message": "Заменён $1 набор."
+  },
+  "listReplaced_few": {
+    "message": "Заменены $1 набора."
+  },
+  "listReplaced_many": {
+    "message": "Заменено $1 наборов."
+  },
+  "listReplaced_other": {
+    "message": "Заменено $1 набора."
+  },
+  "importAskTitle_one": {
+    "message": "Импорт: $1 набор"
+  },
+  "importAskTitle_few": {
+    "message": "Импорт: $1 набора"
+  },
+  "importAskTitle_many": {
+    "message": "Импорт: $1 наборов"
+  },
+  "importAskTitle_other": {
+    "message": "Импорт: $1 набора"
+  },
+  "importAskText_one": {
+    "message": "В списке уже есть $1 набор."
+  },
+  "importAskText_few": {
+    "message": "В списке уже есть $1 набора."
+  },
+  "importAskText_many": {
+    "message": "В списке уже есть $1 наборов."
+  },
+  "importAskText_other": {
+    "message": "В списке уже есть $1 набора."
+  },
+  "addToList": {
+    "message": "Добавить в список"
+  },
+  "replaceList": {
+    "message": "Заменить список"
+  },
+  "conflictTitle_one": {
+    "message": "$1 набор уже есть"
+  },
+  "conflictTitle_few": {
+    "message": "$1 набора уже есть"
+  },
+  "conflictTitle_many": {
+    "message": "$1 наборов уже есть"
+  },
+  "conflictTitle_other": {
+    "message": "$1 набора уже есть"
+  },
+  "conflictText": {
+    "message": "Отличаются в этом файле: $1."
+  },
+  "keepBoth": {
+    "message": "Оставить оба"
+  },
+  "importTitle": {
+    "message": "Импорт наборов"
+  },
+  "importLead": {
+    "message": "Выберите файл JSON, который вы экспортировали из Pinned Tab Sets."
+  },
+  "importSelect": {
+    "message": "Выберите файл"
+  },
+  "importChoose": {
+    "message": "Выбрать файл JSON..."
+  },
+  "importWarning": {
+    "message": "Если в списке уже есть наборы, можно добавить к ним новые или заменить весь список."
+  },
+  "importOnly": {
+    "message": "Поддерживаются только файлы JSON, экспортированные из Pinned Tab Sets."
+  },
+  "welcomeTitle": {
+    "message": "Спасибо, что установили Pinned Tab Sets"
+  },
+  "welcomeLead": {
+    "message": "Сохраняйте закреплённые вкладки в наборы с названиями и открывайте их одним щелчком."
+  },
+  "welcomeStep1": {
+    "message": "Закрепите вкладки, которые нужны вместе"
+  },
+  "welcomeStep1Text": {
+    "message": "Щёлкните вкладку правой кнопкой мыши и выберите «Закрепить»."
+  },
+  "welcomeStep2": {
+    "message": "Нажмите кнопку Pinned Tab Sets на панели инструментов"
+  },
+  "welcomeStep2Text": {
+    "message": "Дайте название закреплённым вкладкам и сохраните их как набор. Потом его можно открыть одним щелчком. Включите «Авто», чтобы открывать его при запуске браузера."
+  },
+  "welcomeStep3": {
+    "message": "Не видите кнопку?"
+  },
+  "welcomeStep3Text": {
+    "message": "Нажмите кнопку «Расширения» (кусочек пазла) рядом с адресной строкой, а затем булавку рядом с Pinned Tab Sets."
+  },
+  "welcomeFooter": {
+    "message": "Без учётных записей и слежки. Наборы хранит ваш браузер."
+  }
+}

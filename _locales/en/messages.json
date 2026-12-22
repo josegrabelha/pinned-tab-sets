@@ -1,0 +1,344 @@
+{
+  "appDescription": {
+    "message": "Save your pinned tabs as named sets and reload them in one click."
+  },
+  "tabSets": {
+    "message": "Tab Sets"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "savePinned": {
+    "message": "Save pinned tabs"
+  },
+  "saveName_one": {
+    "message": "Name for $1 pinned tab..."
+  },
+  "saveName_other": {
+    "message": "Name for $1 pinned tabs..."
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "pinFirst": {
+    "message": "Pin some tabs first"
+  },
+  "search": {
+    "message": "Search by name or link"
+  },
+  "searchNone": {
+    "message": "No tab sets match your search"
+  },
+  "noSets": {
+    "message": "No tab sets yet. Give your pinned tabs a name and save them."
+  },
+  "emptyTitle": {
+    "message": "No pinned tabs yet"
+  },
+  "emptyText": {
+    "message": "Right-click a tab and choose “Pin”, then come back here to save your first set."
+  },
+  "tabs_one": {
+    "message": "$1 tab"
+  },
+  "tabs_other": {
+    "message": "$1 tabs"
+  },
+  "autoload": {
+    "message": "Autoload"
+  },
+  "autoloadHint": {
+    "message": "Open this set when the browser starts. You can turn on more than one."
+  },
+  "drag": {
+    "message": "Drag to reorder"
+  },
+  "openReplace": {
+    "message": "Open and replace pinned tabs"
+  },
+  "openKeep": {
+    "message": "Open and keep pinned tabs"
+  },
+  "update": {
+    "message": "Update with the current pinned tabs"
+  },
+  "updateChanged": {
+    "message": "You pinned or closed tabs. Click to update this set."
+  },
+  "updateAction": {
+    "message": "Update"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "replaced_one": {
+    "message": "$1 unsaved pinned tab was replaced."
+  },
+  "replaced_other": {
+    "message": "$1 unsaved pinned tabs were replaced."
+  },
+  "opened_one": {
+    "message": "$1 tab opened"
+  },
+  "opened_other": {
+    "message": "$1 tabs opened"
+  },
+  "already_one": {
+    "message": "$1 already pinned"
+  },
+  "already_other": {
+    "message": "$1 already pinned"
+  },
+  "failed_one": {
+    "message": "$1 tab could not be opened"
+  },
+  "failed_other": {
+    "message": "$1 tabs could not be opened"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "dismiss": {
+    "message": "Dismiss"
+  },
+  "editTitle": {
+    "message": "Edit Tab Set"
+  },
+  "editHint": {
+    "message": "Open tabs are not changed."
+  },
+  "name": {
+    "message": "Name"
+  },
+  "color": {
+    "message": "Color"
+  },
+  "color_none": {
+    "message": "No color"
+  },
+  "color_red": {
+    "message": "Red"
+  },
+  "color_orange": {
+    "message": "Orange"
+  },
+  "color_yellow": {
+    "message": "Yellow"
+  },
+  "color_green": {
+    "message": "Green"
+  },
+  "color_blue": {
+    "message": "Blue"
+  },
+  "color_purple": {
+    "message": "Purple"
+  },
+  "editTabs": {
+    "message": "Tabs ($1)"
+  },
+  "link": {
+    "message": "Link"
+  },
+  "addLink": {
+    "message": "Add link"
+  },
+  "removeLink": {
+    "message": "Remove link"
+  },
+  "linkInvalid": {
+    "message": "Enter a valid link, such as https://example.com"
+  },
+  "linkRequired": {
+    "message": "Add at least one link."
+  },
+  "nameRequired": {
+    "message": "Enter a name."
+  },
+  "back": {
+    "message": "Back"
+  },
+  "confirmDiscard": {
+    "message": "Discard your changes?"
+  },
+  "discard": {
+    "message": "Discard"
+  },
+  "updateTitle": {
+    "message": "Update “$1”?"
+  },
+  "updateText": {
+    "message": "Its saved tabs ($1) will be replaced with the ones pinned now ($2)."
+  },
+  "updateMixedText": {
+    "message": "All pinned tabs ($1) will be saved in it, including the ones from $2."
+  },
+  "updatedName": {
+    "message": "“$1” updated"
+  },
+  "deleteTitle": {
+    "message": "Delete “$1”?"
+  },
+  "deleteText": {
+    "message": "Its saved tabs ($1) will be removed from the list. Open tabs are not closed."
+  },
+  "replaceTitle": {
+    "message": "Replace “$1”?"
+  },
+  "replaceText": {
+    "message": "A tab set with this name already exists."
+  },
+  "overwrite": {
+    "message": "Replace"
+  },
+  "nothingToSave": {
+    "message": "There are no pinned tabs to save."
+  },
+  "errorQuota": {
+    "message": "This tab set was not saved because it is over the browser storage limit. Try saving fewer tabs, or delete sets you no longer use."
+  },
+  "errorSave": {
+    "message": "The tab set could not be saved. Please try again."
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Light"
+  },
+  "dark": {
+    "message": "Dark"
+  },
+  "menu": {
+    "message": "Menu"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "browser": {
+    "message": "Browser"
+  },
+  "useBrowserLanguage": {
+    "message": "Use browser language"
+  },
+  "exportSets": {
+    "message": "Export Tab Sets"
+  },
+  "importSets": {
+    "message": "Import Tab Sets"
+  },
+  "reportBug": {
+    "message": "Report a Bug"
+  },
+  "exportNone": {
+    "message": "There are no tab sets to export."
+  },
+  "exportFailed": {
+    "message": "The tab sets could not be exported. Please try again."
+  },
+  "importFailed": {
+    "message": "The file could not be imported. Choose a JSON file exported from Pinned Tab Sets."
+  },
+  "importNone": {
+    "message": "No valid tab sets were found to import."
+  },
+  "imported_one": {
+    "message": "$1 tab set imported"
+  },
+  "imported_other": {
+    "message": "$1 tab sets imported"
+  },
+  "existed_one": {
+    "message": "$1 already existed"
+  },
+  "existed_other": {
+    "message": "$1 already existed"
+  },
+  "listReplaced_one": {
+    "message": "$1 tab set was replaced."
+  },
+  "listReplaced_other": {
+    "message": "$1 tab sets were replaced."
+  },
+  "importAskTitle_one": {
+    "message": "Import $1 tab set"
+  },
+  "importAskTitle_other": {
+    "message": "Import $1 tab sets"
+  },
+  "importAskText_one": {
+    "message": "You already have $1 tab set in your list."
+  },
+  "importAskText_other": {
+    "message": "You already have $1 tab sets in your list."
+  },
+  "addToList": {
+    "message": "Add to list"
+  },
+  "replaceList": {
+    "message": "Replace list"
+  },
+  "conflictTitle_one": {
+    "message": "$1 tab set already exists"
+  },
+  "conflictTitle_other": {
+    "message": "$1 tab sets already exist"
+  },
+  "conflictText": {
+    "message": "Different in this file: $1."
+  },
+  "keepBoth": {
+    "message": "Keep both"
+  },
+  "importTitle": {
+    "message": "Import tab sets"
+  },
+  "importLead": {
+    "message": "Choose the JSON file you previously exported from Pinned Tab Sets."
+  },
+  "importSelect": {
+    "message": "Select your file"
+  },
+  "importChoose": {
+    "message": "Choose JSON file..."
+  },
+  "importWarning": {
+    "message": "If your list already has tab sets, you can add these to it or replace it."
+  },
+  "importOnly": {
+    "message": "Only JSON files exported from Pinned Tab Sets are supported."
+  },
+  "welcomeTitle": {
+    "message": "Thank you for installing Pinned Tab Sets"
+  },
+  "welcomeLead": {
+    "message": "Save your pinned tabs as named sets and reload them in one click."
+  },
+  "welcomeStep1": {
+    "message": "Pin the tabs you want to keep together"
+  },
+  "welcomeStep1Text": {
+    "message": "Right-click a tab and choose “Pin”."
+  },
+  "welcomeStep2": {
+    "message": "Click the Pinned Tab Sets button in your toolbar"
+  },
+  "welcomeStep2Text": {
+    "message": "Give your pinned tabs a name and save them as a set. Later, open the set in one click. Turn on Autoload to open it when the browser starts."
+  },
+  "welcomeStep3": {
+    "message": "Don’t see the button?"
+  },
+  "welcomeStep3Text": {
+    "message": "Click the Extensions button (puzzle piece) near the address bar, then click the pin next to Pinned Tab Sets."
+  },
+  "welcomeFooter": {
+    "message": "No accounts and no tracking. Your sets are stored by your browser."
+  }
+}

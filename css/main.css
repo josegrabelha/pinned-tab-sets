@@ -1,0 +1,1279 @@
+/* --- Prevent viewport scrollbars in the popup (esp. Firefox) --- */
+html,
+body {
+  /* Never show the popup window's own scrollbars; use internal scrollers instead */
+  overflow: clip;
+}
+
+/* Fallback for engines that don't support overflow: clip yet */
+@supports not (overflow: clip) {
+
+  html,
+  body {
+    overflow: hidden;
+  }
+}
+
+/* Reset and base layout */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 12pt;
+  font-family: Calibri, sans-serif;
+  width: 600px;
+  /* Same height with one, two or three sets, and room for menus and dialogs */
+  min-height: 232px;
+  padding: 0.5em;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color var(--theme-xfade) var(--theme-ease), color var(--theme-xfade) var(--theme-ease);
+}
+
+button {
+  font-family: inherit;
+  font-size: 0.95em;
+  line-height: 1.8em;
+  height: 1.8em;
+  border: none;
+  border-radius: 4px;
+  padding: 0 0.8em;
+  /* margin-left: 0.5em; */
+  outline: none;
+  cursor: pointer;
+  color: var(--button-text);
+  transition: background-color var(--theme-xfade) var(--theme-ease), color var(--theme-xfade) var(--theme-ease);
+}
+
+/* Specific button color classes */
+.set-load {
+  background-color: var(--button-bg-success);
+}
+
+.set-load:hover {
+  background-color: var(--button-bg-success-hover);
+}
+
+.set-save,
+.primary {
+  background-color: var(--button-bg-primary);
+}
+
+.set-save:hover,
+.primary:hover {
+  background-color: var(--button-bg-primary-hover);
+}
+
+.set-delete {
+  background-color: var(--button-bg-danger);
+}
+
+.set-delete:hover {
+  background-color: var(--button-bg-danger-hover);
+}
+
+.set-edit {
+  background-color: var(--button-bg-secondary);
+}
+
+.set-edit:hover {
+  background-color: var(--button-bg-secondary-hover);
+}
+
+#load-area {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-top: 0.4em;
+}
+
+/* Tab set card */
+.load-row {
+  display: flex;
+  align-items: center;
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  background-color: var(--card-bg);
+  /* background-color: #c4c4c420; */
+  /* border: 1px solid var(--card-border); */
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition: background-color var(--theme-xfade) var(--theme-ease), border-color var(--theme-xfade) var(--theme-ease);
+}
+
+/* Highlight active tab set */
+.load-row.active {
+  border-color: var(--primary-color);
+}
+
+.load-row .set-title {
+  flex-grow: 1;
+  font-size: .95em;
+  /* line-height: 1.5em; */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-right: 0.5em;
+}
+
+/* ------------------------------------------------------------------------- */
+/* Autoload toggle
+
+   Each tab set row includes a custom "autoload" control.  It is rendered as a
+   small switch (styled via the .switch class) with a tiny label below it.
+   The underlying input is a checkbox (so the user can toggle the state on or
+   off) which is hidden from view.  The .switch element represents the
+   track and knob of the toggle, and the label text is displayed below.
+*/
+.load-row .autoload-wrapper {
+  margin-right: 0.5em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.80em;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+/* Hide the native checkbox but keep it accessible for toggling */
+.load-row .autoload-wrapper input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* The visual switch track and knob */
+.load-row .autoload-wrapper .switch {
+  position: relative;
+  display: inline-block;
+  /* Smaller track for the autoload toggle */
+  width: 22px;
+  height: 12px;
+  background-color: var(--muted-text);
+  border-radius: 12px;
+  /* Smoothly animate colour changes when toggled */
+  transition: background-color .3s ease-in-out;
+  margin-bottom: 2px;
+}
+
+/* The knob inside the switch */
+.load-row .autoload-wrapper .switch::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  left: 2px;
+  top: 2px;
+  background-color: var(--background-color);
+  border-radius: 50%;
+  /* Smoothly animate the knob sliding */
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Change colours when toggled on */
+.load-row .autoload-wrapper input:checked+.switch {
+  background-color: var(--primary-color);
+}
+
+.load-row .autoload-wrapper input:checked+.switch::after {
+  /* Translate the knob to the right edge when checked */
+  transform: translateX(10px);
+}
+
+/* Label beneath the switch */
+.autoload-desc {
+  font-size: 0.70em;
+  color: var(--muted-text);
+  line-height: 1.2;
+}
+
+/* Buttons inside a load row */
+.load-row button {
+  flex-shrink: 0;
+  margin-left: 0.25em;
+  font-size: 0.95em;
+  padding: 0 0.6em;
+  height: 1.8em;
+  /* line-height: 1.8em; */
+}
+
+/* ------------------------------------------------------------------------- */
+/* Drag and drop enhancements */
+
+/* A small handle on the far left of each row indicates it can be reordered.
+   Users must click this handle to initiate dragging. The cursor hints that
+   movement is restricted to the vertical axis (ns-resize). */
+/* Drag handle container. Displays an inline SVG that inherits its colour
+   from the current CSS context. A grab/grabbing cursor indicates the
+   drag state. */
+.load-row .drag-handle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.5em;
+  width: 16px;
+  height: 18px;
+  cursor: grab;
+  user-select: none;
+  color: var(--icon-color);
+  transition: color var(--theme-xfade) var(--theme-ease);
+}
+
+/* Hover effect for the drag handle: match other icons */
+.load-row .drag-handle:hover {
+  color: var(--icon-hover);
+}
+
+/* SVG inside drag handle scales to fill the container and uses currentColor */
+.load-row .drag-handle svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  fill: currentColor;
+  pointer-events: none;
+}
+
+/* When dragging, switch to a closed hand cursor */
+.load-row.dragging .drag-handle,
+.load-row .drag-handle:active {
+  cursor: grabbing;
+}
+
+/* While dragging, the row floats above its siblings. The reduced opacity
+   and subtle shadow provide feedback that the item is in motion. */
+.load-row.dragging {
+  opacity: 0.8;
+  background-color: var(--card-bg);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* A placeholder occupies the space where the dragged row will be dropped.
+   The dashed border mirrors the primary colour and the height is set
+   dynamically via inline styles based on the dragged row. */
+.placeholder-row {
+  box-sizing: border-box;
+  background-color: var(--card-bg);
+  border: 1px dashed var(--primary-color);
+  border-radius: 6px;
+  margin-bottom: 6px;
+  pointer-events: none;
+}
+
+.placeholder-row:last-child {
+  margin-bottom: 0;
+}
+
+/* ------------------------------------------------------------------------- */
+/* Theme variables for light and dark modes */
+
+/* Default (light) theme */
+:root {
+  --background-color: #ffffff;
+  --text-color: #333333;
+  --muted-text: #777777;
+  --section-border: #e0e0e0;
+  --header-background: #f9f9f9;
+  --header-border: #e0e0e0;
+  --icon-color: #c4c4c4;
+  --icon-hover: #b4b4b4;
+  --menu-background: #ffffff;
+  --input-bg: #f5f5f5;
+  --input-border: #dddddd;
+  /* --card-bg: #ffffff; */
+  --card-bg: #c4c4c435;
+  --card-border: #e0e0e0;
+  --placeholder-color: #888888;
+  --button-text: #ffffff;
+  --button-bg-primary: #4fc3f7;
+  --button-bg-primary-hover: #29b6f6;
+  --button-bg-success: #81c784;
+  --button-bg-success-hover: #66bb6a;
+  --button-bg-danger: #ff8a65;
+  --button-bg-danger-hover: #ff7043;
+  --button-bg-secondary: #b0bec5;
+  --button-bg-secondary-hover: #90a4ae;
+  --primary-color: #4fc3f7;
+  --theme-xfade: 600ms;
+  /* was ~200ms overall */
+  --theme-ease: cubic-bezier(.2, .8, .2, 1);
+  /* nice, smooth easing */
+  --row-btn-w: 80px;
+  /* Highlight colour for menu items (light mode) */
+  --menu-hover-bg: rgba(0, 0, 0, 0.08);
+}
+
+/* Dark theme overrides */
+html.dark-mode {
+  --background-color: #1e1e1e;
+  --text-color: #e0e0e0;
+  --muted-text: #888888;
+  --section-border: #444444;
+  --header-background: #2c2c2c;
+  --header-border: #444444;
+  --icon-color: #5c5c5c;
+  --icon-hover: #4f4f4f;
+  --menu-background: #2a2a2a;
+  --input-bg: #2a2a2a;
+  --input-border: #555555;
+  /* --card-bg: #252525; */
+  --card-bg: #c4c4c420;
+  --card-border: #444444;
+  --placeholder-color: #666666;
+  --button-text: #ffffff;
+  --button-bg-primary: #2196f3;
+  --button-bg-primary-hover: #1976d2;
+  --button-bg-success: #4caf50;
+  --button-bg-success-hover: #388e3c;
+  --button-bg-danger: #e64a19;
+  --button-bg-danger-hover: #d84315;
+  --button-bg-secondary: #546e7a;
+  --button-bg-secondary-hover: #455a64;
+  --primary-color: #2196f3;
+
+  /* Highlight colour for menu items (dark mode) */
+  --menu-hover-bg: rgba(255, 255, 255, 0.12);
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+#app {
+  display: flow-root;
+}
+
+/* Header container */
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 8px;
+  background-color: var(--header-background);
+  border-bottom: 1px solid var(--header-border);
+  margin-bottom: 0.3em;
+  line-height: 1;
+}
+
+/* Logo and title */
+#logo {
+  display: flex;
+  align-items: center;
+}
+
+#logo img {
+  width: 20px;
+  height: 20px;
+  margin-right: 4px;
+}
+
+#logo .pd-title {
+  font-size: 0.95em;
+  font-weight: 500;
+}
+
+/* Icons container */
+#icons {
+  display: flex;
+  align-items: center;
+}
+
+#icons>span+span {
+  margin-left: 6px;
+}
+
+/* Outline icons (Tabler): drawn with strokes in the current text color */
+.btn-icon,
+.menu-icon,
+#icons svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#icons #menu_btn svg,
+#icons #theme_btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Menu overlay styles (overlay) */
+/* Anchors the absolute menu */
+.menu-wrap {
+  position: relative;
+  display: inline-flex;
+}
+
+/* Triggers */
+#icons #menu_btn,
+#icons #theme_btn {
+  --trigger-size: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--trigger-size);
+  height: var(--trigger-size);
+  /* padding: 1px; */
+
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--muted-text);
+  background: transparent;
+  padding: 0;
+  user-select: none;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+#icons #menu_btn:hover,
+#icons #menu_btn:focus-visible,
+#icons #theme_btn:hover,
+#icons #theme_btn:focus-visible {
+  color: var(--text-color);
+  background: var(--menu-hover-bg);
+  outline: none;
+}
+
+/* The theme button shows only the icon of the selected option */
+.theme-icon {
+  display: none;
+}
+
+html[data-theme="system"] .theme-icon-system,
+html[data-theme="light"] .theme-icon-light,
+html[data-theme="dark"] .theme-icon-dark {
+  display: block;
+}
+
+/* Submenu (overlay; hidden by default) */
+.menu-wrap .menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  min-width: 30px;
+  background: var(--menu-background);
+  color: var(--text-color);
+  border: 1px solid var(--header-border);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  padding: 3px;
+  z-index: 1000;
+  display: none !important;
+  transition: background-color var(--theme-xfade) var(--theme-ease), border-color var(--theme-xfade) var(--theme-ease), color var(--theme-xfade) var(--theme-ease);
+}
+
+/* Reveal the menu only when open */
+.menu-wrap.open .menu {
+  display: block !important;
+}
+
+/* Menu items — compact, remove native button chrome */
+.menu-item {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  outline: none;
+  color: inherit;
+  font: inherit;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  /* width: 100%; */
+  width: calc(100% - 6px);
+  margin: 0 3px;
+  min-height: 24px;
+  padding: 3px 7px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 11.5px;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: background-color 100ms ease;
+  border-radius: 6px;
+
+  /*
+   * Remove the default underline on menu links.  The menu items can
+   * be implemented as <button> or <a> elements; adding
+   * text‑decoration: none ensures that anchor tags like the
+   * back link are presented consistently with other menu
+   * actions and do not show an underline by default.  This also
+   * maintains a clean look in both light and dark themes.
+   */
+  text-decoration: none;
+}
+
+/* Provide a clear highlight on hover/focus and ensure consistent left/right padding */
+.menu-item:hover,
+.menu-item:focus-visible {
+  background-color: var(--menu-hover-bg);
+  outline: none;
+}
+
+.menu-icon {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+}
+
+/* Check mark on the selected theme */
+.menu-check {
+  margin-left: auto;
+  visibility: hidden;
+}
+
+.menu-item[aria-checked="true"] .menu-check {
+  visibility: visible;
+}
+
+/* Optional separators (if you add .sep) */
+.menu .sep {
+  height: 1px;
+  margin: 4px 2px;
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 1px;
+}
+
+/* ------------------------------------------------------------------------- */
+/* Dialogs (SweetAlert).  The library loads its own styles after these, so they
+   need !important. */
+.swal-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.32) !important;
+}
+
+html.dark-mode .swal-overlay {
+  background-color: rgba(0, 0, 0, 0.55) !important;
+}
+
+.swal-overlay::before {
+  display: none !important;
+}
+
+/* Hidden overlays stay in the page: do not let them catch clicks */
+.swal-overlay:not(.swal-overlay--show-modal) {
+  pointer-events: none;
+}
+
+.swal-modal {
+  width: 380px !important;
+  margin: 0 !important;
+  padding: 16px 18px 14px;
+  text-align: left !important;
+  color: var(--text-color);
+  background-color: var(--menu-background) !important;
+  border: 1px solid var(--header-border);
+  border-radius: 10px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .28);
+  animation: none !important;
+}
+
+.swal-title {
+  margin: 0 0 7px !important;
+  padding: 0 !important;
+  font-size: 15px !important;
+  font-weight: bold;
+  line-height: 1.3 !important;
+  text-align: left !important;
+  color: var(--text-color) !important;
+  overflow-wrap: anywhere;
+}
+
+.swal-text {
+  display: block !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  text-align: left !important;
+  color: var(--muted-text) !important;
+}
+
+html.dark-mode .swal-text {
+  color: #a8a8a8 !important;
+}
+
+/* A text without a title is the whole message */
+.swal-text:first-child {
+  color: var(--text-color) !important;
+}
+
+.swal-footer {
+  margin: 14px 0 0 !important;
+  padding: 0 !important;
+  text-align: right;
+}
+
+.swal-button-container {
+  margin: 0 0 0 6px !important;
+}
+
+.swal-button {
+  height: 30px;
+  padding: 0 14px !important;
+  font-family: inherit;
+  font-size: 13px !important;
+  font-weight: normal !important;
+  line-height: 1;
+  color: var(--button-text) !important;
+  background-color: var(--button-bg-primary) !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+
+.swal-button:hover {
+  background-color: var(--button-bg-primary-hover) !important;
+}
+
+.swal-button--cancel {
+  color: var(--text-color) !important;
+  background-color: transparent !important;
+}
+
+.swal-button--cancel:hover {
+  background-color: var(--menu-hover-bg) !important;
+}
+
+.dialog-delete .swal-button--confirm {
+  background-color: var(--button-bg-danger-hover) !important;
+}
+
+.dialog-wide {
+  width: 440px !important;
+}
+
+.swal-button--danger {
+  background-color: var(--button-bg-danger-hover) !important;
+}
+
+.swal-button:focus-visible {
+  box-shadow: 0 0 0 2px var(--primary-color) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --theme-xfade: 0ms;
+  }
+}
+
+/*--------*/
+
+
+/* --- Base button --- */
+.btn {
+  --bg: #111;
+  --fg: #fff;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 8px 18px;
+  min-height: 40px;
+  border-radius: 9999px;
+  box-sizing: border-box;
+
+  background: var(--bg);
+  border: 1px solid rgba(0, 0, 0, .08);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .12);
+  color: var(--fg);
+
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+
+  transition: transform .08s ease, box-shadow .12s ease, filter .12s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .14);
+  filter: brightness(.98);
+  color: var(--fg);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+}
+
+.btn:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+/* ======================
+   Additional styles
+   ======================
+
+   The following rules provide improved theming and animations as
+   requested.  Dark-mode separators are brightened to remain visible
+   against a dark menu background.  These additions do
+   not interfere with existing styles and only activate when needed.
+*/
+
+/* Ensure the menu separator remains visible in dark mode. */
+html.dark-mode .menu .sep {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Fade-in when a page opens.  It is pure CSS, so it starts with the first
+   paint and never waits for scripts. */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}
+
+body {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    animation: none;
+  }
+}
+
+/* --- Iconized buttons --- */
+.button-wrap {
+  display: flex;
+  flex: none;
+}
+
+.button-wrap button {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Inherit the button text color so icons follow the existing color pattern */
+.btn-icon {
+  flex: 0 0 auto;
+  vertical-align: middle;
+  width: 20px;
+  height: 20px;
+  transform: none !important;
+}
+
+/* Wider action buttons with consistent spacing */
+.button-wrap button {
+  min-width: 1.5em;
+  padding: 0.5em .8em;
+  justify-content: center;
+}
+
+/* Disabled buttons styling */
+button:disabled,
+button[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: auto;
+  filter: grayscale(20%);
+}
+
+/* The set that is open, and the ones opened together with it */
+.load-row.active {
+  box-shadow: inset 2px 0 0 var(--primary-color);
+}
+
+.load-row.added {
+  box-shadow: inset 2px 0 0 color-mix(in srgb, var(--primary-color) 45%, transparent);
+}
+
+/* Set name, color and number of tabs */
+.load-row .set-title {
+  display: flex;
+  align-items: baseline;
+  min-width: 0;
+}
+
+.set-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.set-color {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-right: 7px;
+  border-radius: 50%;
+  align-self: center;
+}
+
+.set-count {
+  flex: none;
+  margin-left: 8px;
+  font-size: 0.8em;
+  color: var(--muted-text);
+}
+
+[data-color="red"] { background-color: #ef5350; }
+[data-color="orange"] { background-color: #ff9800; }
+[data-color="yellow"] { background-color: #fdd835; }
+[data-color="green"] { background-color: #4caf50; }
+[data-color="blue"] { background-color: #29b6f6; }
+[data-color="purple"] { background-color: #ab47bc; }
+
+/* Open and keep: outlined, because replacing is the main action */
+.set-add {
+  background: transparent;
+  color: var(--button-bg-success-hover);
+  box-shadow: inset 0 0 0 1.5px var(--button-bg-success);
+}
+
+.set-add:hover {
+  background-color: var(--menu-hover-bg);
+}
+
+html.dark-mode .set-add {
+  color: #81c784;
+}
+
+/* The pinned tabs are no longer the ones in the active set */
+.set-save.changed {
+  position: relative;
+}
+
+.set-save.changed::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #ff9800;
+  border: 2px solid var(--background-color);
+}
+
+/* ------------------------------------------------------------------------- */
+/* Title bar: title, notice with Undo, search and save, all in one line */
+
+h2 {
+  font-size: .95em;
+  color: var(--text-color);
+  white-space: nowrap;
+}
+
+#title_bar,
+.edit-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 4px 0 4px 3px;
+  border-bottom: 1px solid var(--section-border);
+}
+
+#title_bar h2 {
+  margin-right: auto;
+}
+
+#title_bar button,
+#title_bar input {
+  height: 26px;
+  font-size: 12.5px;
+  line-height: 1;
+}
+
+#title_bar .btn-icon {
+  width: 16px;
+  height: 16px;
+}
+
+#title_bar .primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: none;
+  padding: 0 11px;
+  white-space: nowrap;
+}
+
+/* With a notice showing there is only room for the icon */
+#title_bar .primary.compact {
+  padding: 0 7px;
+}
+
+.compact span {
+  display: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#notice,
+#search_box,
+#save_box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+#notice_check {
+  flex: none;
+  color: var(--button-bg-success-hover);
+}
+
+#notice_text {
+  font-size: 12.5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#title_bar #notice_undo {
+  flex: none;
+  height: 22px;
+  padding: 0 9px;
+  font-weight: bold;
+  color: var(--text-color);
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--primary-color);
+}
+
+#title_bar #notice_undo:hover {
+  background: var(--menu-hover-bg);
+}
+
+#save-name {
+  width: 264px;
+  min-width: 0;
+}
+
+#search_box {
+  width: 240px;
+  height: 26px;
+  padding-left: 7px;
+  border: 1px solid var(--primary-color);
+  border-radius: 4px;
+  background: var(--input-bg);
+  color: var(--muted-text);
+}
+
+#title_bar #search_input {
+  flex: 1;
+  min-width: 0;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+/* Text fields in the title bar and in the edit view */
+#title_bar input,
+#edit_view input {
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  padding: 0 .6em;
+  background: var(--input-bg);
+  color: var(--text-color);
+  font-family: inherit;
+  outline: none;
+}
+
+#title_bar input::placeholder,
+#edit_view input::placeholder {
+  color: var(--placeholder-color);
+  opacity: 1;
+}
+
+#save-name:focus,
+#edit_view input:focus {
+  border-color: var(--primary-color) !important;
+}
+
+/* Buttons without a background */
+.icon-plain,
+.plain {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex: none;
+  background: transparent;
+  color: var(--text-color);
+}
+
+.icon-plain {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  color: var(--muted-text);
+}
+
+.icon-plain:hover,
+.plain:hover {
+  background: var(--menu-hover-bg);
+  color: var(--text-color);
+}
+
+button:focus-visible,
+.autoload-wrapper input:focus-visible+.switch {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 1px;
+}
+
+.message,
+#welcome {
+  padding: .8em .5em .4em;
+  text-align: center;
+  font-size: 0.8em;
+  color: var(--placeholder-color);
+}
+
+.message {
+  font-style: italic;
+}
+
+#welcome {
+  padding: 1.4em 3em 1em;
+  color: var(--muted-text);
+}
+
+#welcome strong {
+  font-size: 1.15em;
+  color: var(--text-color);
+}
+
+#welcome p {
+  margin: .5em 0 .6em;
+  line-height: 1.45;
+}
+
+.link {
+  background: transparent;
+  color: var(--button-bg-primary-hover);
+  text-decoration: underline;
+}
+
+/* Rows cannot be reordered while the list is filtered */
+.searching .drag-handle {
+  opacity: .35;
+  cursor: default !important;
+}
+
+/* ------------------------------------------------------------------------- */
+/* Edit view */
+
+.edit-title .btn-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.edit-title span {
+  margin-left: auto;
+  font-size: 0.75em;
+  font-style: italic;
+  color: var(--muted-text);
+}
+
+.edit-top {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.edit-top>div:first-child {
+  flex: 1;
+}
+
+#edit_view label,
+#edit_view .label {
+  display: block;
+  margin: 10px 0 4px;
+  font-size: 0.75em;
+  color: var(--muted-text);
+}
+
+#edit_view input {
+  width: 100%;
+  height: 30px;
+  font-size: 0.85em;
+}
+
+#edit_view input.invalid {
+  border-color: var(--button-bg-danger-hover) !important;
+}
+
+.error {
+  margin: 3px 0 0 2px;
+  font-size: 0.75em;
+  color: var(--button-bg-danger-hover);
+}
+
+html.dark-mode .error {
+  color: #ff8a65;
+}
+
+#edit_colors {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 30px;
+  padding: 0 3px;
+}
+
+#edit_colors button {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+#edit_colors button[data-color="none"] {
+  border: 1.5px solid var(--muted-text);
+  background: linear-gradient(135deg, transparent 45%, var(--muted-text) 45% 55%, transparent 55%);
+}
+
+#edit_colors button[aria-checked="true"] {
+  box-shadow: 0 0 0 2px var(--background-color), 0 0 0 4px var(--text-color);
+}
+
+#edit_links {
+  max-height: 252px;
+  overflow-y: auto;
+}
+
+.edit-link {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 6px;
+  margin-bottom: 5px;
+}
+
+.edit-link input {
+  flex: 1;
+}
+
+.edit-link .error {
+  flex-basis: 100%;
+}
+
+.edit-link .btn-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.edit-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 9px;
+  border-top: 1px solid var(--section-border);
+}
+
+.edit-actions button {
+  height: 30px;
+  padding: 0 14px;
+  font-size: 0.85em;
+}
+
+#edit_add {
+  margin-right: auto;
+  padding: 0 8px;
+}
+
+.edit-actions .btn-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* ------------------------------------------------------------------------- */
+/* Tooltips: same look as the menus */
+
+.tooltip {
+  position: fixed;
+  z-index: 2000;
+  width: max-content;
+  max-width: 230px;
+  padding: 5px 9px;
+  border: 1px solid var(--header-border);
+  border-radius: 6px;
+  background: var(--menu-background);
+  color: var(--text-color);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .16);
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: center;
+  pointer-events: none;
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  left: var(--arrow);
+  bottom: -5px;
+  width: 8px;
+  height: 8px;
+  margin-left: -4px;
+  border: solid var(--header-border);
+  border-width: 0 1px 1px 0;
+  background: inherit;
+  transform: rotate(45deg);
+}
+
+.tooltip.below::after {
+  top: -5px;
+  bottom: auto;
+  transform: rotate(225deg);
+}
+
+html.dark-mode .tooltip {
+  background: #383838;
+  border-color: #5a5a5a;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .5);
+}
+
+html.dark-mode .tooltip::after {
+  border-color: #5a5a5a;
+}
+
+/* ------------------------------------------------------------------------- */
+/* Language list */
+
+.menu-value {
+  margin-left: auto;
+  padding-left: 18px;
+  color: var(--muted-text);
+}
+
+#menu_languages {
+  width: 396px;
+}
+
+#language_list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Scrollbars and native controls follow the theme */
+html {
+  color-scheme: light;
+}
+
+html.dark-mode {
+  color-scheme: dark;
+}

@@ -1,0 +1,344 @@
+{
+  "appDescription": {
+    "message": "Speichere angeheftete Tabs als benannte Sets und öffne sie mit einem Klick wieder."
+  },
+  "tabSets": {
+    "message": "Tab-Sets"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "savePinned": {
+    "message": "Angeheftete Tabs speichern"
+  },
+  "saveName_one": {
+    "message": "Name für $1 angehefteten Tab..."
+  },
+  "saveName_other": {
+    "message": "Name für $1 angeheftete Tabs..."
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "pinFirst": {
+    "message": "Hefte zuerst einige Tabs an"
+  },
+  "search": {
+    "message": "Nach Name oder Link suchen"
+  },
+  "searchNone": {
+    "message": "Keine passenden Tab-Sets gefunden"
+  },
+  "noSets": {
+    "message": "Noch keine Tab-Sets. Gib deinen angehefteten Tabs einen Namen und speichere sie."
+  },
+  "emptyTitle": {
+    "message": "Noch keine angehefteten Tabs"
+  },
+  "emptyText": {
+    "message": "Klicke mit der rechten Maustaste auf einen Tab und wähle „Anheften“. Komm dann hierher zurück, um dein erstes Set zu speichern."
+  },
+  "tabs_one": {
+    "message": "$1 Tab"
+  },
+  "tabs_other": {
+    "message": "$1 Tabs"
+  },
+  "autoload": {
+    "message": "Auto"
+  },
+  "autoloadHint": {
+    "message": "Dieses Set beim Start des Browsers öffnen. Du kannst mehrere einschalten."
+  },
+  "drag": {
+    "message": "Zum Sortieren ziehen"
+  },
+  "openReplace": {
+    "message": "Öffnen und angeheftete Tabs ersetzen"
+  },
+  "openKeep": {
+    "message": "Öffnen und angeheftete Tabs behalten"
+  },
+  "update": {
+    "message": "Mit den aktuellen angehefteten Tabs aktualisieren"
+  },
+  "updateChanged": {
+    "message": "Du hast Tabs angeheftet oder geschlossen. Klicke, um dieses Set zu aktualisieren."
+  },
+  "updateAction": {
+    "message": "Aktualisieren"
+  },
+  "edit": {
+    "message": "Bearbeiten"
+  },
+  "delete": {
+    "message": "Löschen"
+  },
+  "replaced_one": {
+    "message": "$1 nicht gespeicherter Tab wurde ersetzt."
+  },
+  "replaced_other": {
+    "message": "$1 nicht gespeicherte Tabs wurden ersetzt."
+  },
+  "opened_one": {
+    "message": "$1 Tab geöffnet"
+  },
+  "opened_other": {
+    "message": "$1 Tabs geöffnet"
+  },
+  "already_one": {
+    "message": "$1 bereits angeheftet"
+  },
+  "already_other": {
+    "message": "$1 bereits angeheftet"
+  },
+  "failed_one": {
+    "message": "$1 Tab konnte nicht geöffnet werden"
+  },
+  "failed_other": {
+    "message": "$1 Tabs konnten nicht geöffnet werden"
+  },
+  "undo": {
+    "message": "Rückgängig"
+  },
+  "dismiss": {
+    "message": "Schließen"
+  },
+  "editTitle": {
+    "message": "Tab-Set bearbeiten"
+  },
+  "editHint": {
+    "message": "Geöffnete Tabs bleiben unverändert."
+  },
+  "name": {
+    "message": "Name"
+  },
+  "color": {
+    "message": "Farbe"
+  },
+  "color_none": {
+    "message": "Keine Farbe"
+  },
+  "color_red": {
+    "message": "Rot"
+  },
+  "color_orange": {
+    "message": "Orange"
+  },
+  "color_yellow": {
+    "message": "Gelb"
+  },
+  "color_green": {
+    "message": "Grün"
+  },
+  "color_blue": {
+    "message": "Blau"
+  },
+  "color_purple": {
+    "message": "Lila"
+  },
+  "editTabs": {
+    "message": "Tabs ($1)"
+  },
+  "link": {
+    "message": "Link"
+  },
+  "addLink": {
+    "message": "Link hinzufügen"
+  },
+  "removeLink": {
+    "message": "Link entfernen"
+  },
+  "linkInvalid": {
+    "message": "Gib einen gültigen Link ein, z. B. https://example.com"
+  },
+  "linkRequired": {
+    "message": "Füge mindestens einen Link hinzu."
+  },
+  "nameRequired": {
+    "message": "Gib einen Namen ein."
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "confirmDiscard": {
+    "message": "Änderungen verwerfen?"
+  },
+  "discard": {
+    "message": "Verwerfen"
+  },
+  "updateTitle": {
+    "message": "„$1“ aktualisieren?"
+  },
+  "updateText": {
+    "message": "Die gespeicherten Tabs ($1) werden durch die jetzt angehefteten ($2) ersetzt."
+  },
+  "updateMixedText": {
+    "message": "Alle angehefteten Tabs ($1) werden darin gespeichert, auch die aus $2."
+  },
+  "updatedName": {
+    "message": "„$1“ aktualisiert"
+  },
+  "deleteTitle": {
+    "message": "„$1“ löschen?"
+  },
+  "deleteText": {
+    "message": "Die gespeicherten Tabs ($1) werden aus der Liste entfernt. Geöffnete Tabs bleiben offen."
+  },
+  "replaceTitle": {
+    "message": "„$1“ ersetzen?"
+  },
+  "replaceText": {
+    "message": "Es gibt bereits ein Tab-Set mit diesem Namen."
+  },
+  "overwrite": {
+    "message": "Ersetzen"
+  },
+  "nothingToSave": {
+    "message": "Es gibt keine angehefteten Tabs zum Speichern."
+  },
+  "errorQuota": {
+    "message": "Das Tab-Set wurde nicht gespeichert, weil es das Speicherlimit des Browsers überschreitet. Speichere weniger Tabs oder lösche Sets, die du nicht mehr brauchst."
+  },
+  "errorSave": {
+    "message": "Das Tab-Set konnte nicht gespeichert werden. Bitte versuche es erneut."
+  },
+  "theme": {
+    "message": "Design"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Hell"
+  },
+  "dark": {
+    "message": "Dunkel"
+  },
+  "menu": {
+    "message": "Menü"
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "browser": {
+    "message": "Browser"
+  },
+  "useBrowserLanguage": {
+    "message": "Browsersprache verwenden"
+  },
+  "exportSets": {
+    "message": "Tab-Sets exportieren"
+  },
+  "importSets": {
+    "message": "Tab-Sets importieren"
+  },
+  "reportBug": {
+    "message": "Fehler melden"
+  },
+  "exportNone": {
+    "message": "Es gibt keine Tab-Sets zum Exportieren."
+  },
+  "exportFailed": {
+    "message": "Die Tab-Sets konnten nicht exportiert werden. Bitte versuche es erneut."
+  },
+  "importFailed": {
+    "message": "Die Datei konnte nicht importiert werden. Wähle eine JSON-Datei, die aus Pinned Tab Sets exportiert wurde."
+  },
+  "importNone": {
+    "message": "Es wurden keine gültigen Tab-Sets zum Importieren gefunden."
+  },
+  "imported_one": {
+    "message": "$1 Tab-Set importiert"
+  },
+  "imported_other": {
+    "message": "$1 Tab-Sets importiert"
+  },
+  "existed_one": {
+    "message": "$1 bereits vorhanden"
+  },
+  "existed_other": {
+    "message": "$1 bereits vorhanden"
+  },
+  "listReplaced_one": {
+    "message": "$1 Tab-Set wurde ersetzt."
+  },
+  "listReplaced_other": {
+    "message": "$1 Tab-Sets wurden ersetzt."
+  },
+  "importAskTitle_one": {
+    "message": "$1 Tab-Set importieren"
+  },
+  "importAskTitle_other": {
+    "message": "$1 Tab-Sets importieren"
+  },
+  "importAskText_one": {
+    "message": "Deine Liste enthält bereits $1 Tab-Set."
+  },
+  "importAskText_other": {
+    "message": "Deine Liste enthält bereits $1 Tab-Sets."
+  },
+  "addToList": {
+    "message": "Zur Liste hinzufügen"
+  },
+  "replaceList": {
+    "message": "Liste ersetzen"
+  },
+  "conflictTitle_one": {
+    "message": "$1 Tab-Set ist bereits vorhanden"
+  },
+  "conflictTitle_other": {
+    "message": "$1 Tab-Sets sind bereits vorhanden"
+  },
+  "conflictText": {
+    "message": "Anders in dieser Datei: $1."
+  },
+  "keepBoth": {
+    "message": "Beide behalten"
+  },
+  "importTitle": {
+    "message": "Tab-Sets importieren"
+  },
+  "importLead": {
+    "message": "Wähle die JSON-Datei, die du aus Pinned Tab Sets exportiert hast."
+  },
+  "importSelect": {
+    "message": "Datei auswählen"
+  },
+  "importChoose": {
+    "message": "JSON-Datei wählen..."
+  },
+  "importWarning": {
+    "message": "Wenn deine Liste bereits Tab-Sets enthält, kannst du diese hinzufügen oder die Liste ersetzen."
+  },
+  "importOnly": {
+    "message": "Es werden nur JSON-Dateien unterstützt, die aus Pinned Tab Sets exportiert wurden."
+  },
+  "welcomeTitle": {
+    "message": "Danke, dass du Pinned Tab Sets installiert hast"
+  },
+  "welcomeLead": {
+    "message": "Speichere angeheftete Tabs als benannte Sets und öffne sie mit einem Klick wieder."
+  },
+  "welcomeStep1": {
+    "message": "Hefte die Tabs an, die zusammengehören"
+  },
+  "welcomeStep1Text": {
+    "message": "Klicke mit der rechten Maustaste auf einen Tab und wähle „Anheften“."
+  },
+  "welcomeStep2": {
+    "message": "Klicke in der Symbolleiste auf Pinned Tab Sets"
+  },
+  "welcomeStep2Text": {
+    "message": "Gib deinen angehefteten Tabs einen Namen und speichere sie als Set. Später öffnest du das Set mit einem Klick. Schalte Auto ein, um es beim Start des Browsers zu öffnen."
+  },
+  "welcomeStep3": {
+    "message": "Du siehst die Schaltfläche nicht?"
+  },
+  "welcomeStep3Text": {
+    "message": "Klicke neben der Adressleiste auf Erweiterungen (Puzzleteil) und dann auf die Stecknadel neben Pinned Tab Sets."
+  },
+  "welcomeFooter": {
+    "message": "Keine Konten, kein Tracking. Deine Sets werden von deinem Browser gespeichert."
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "appDescription": {
+    "message": "固定したタブを名前付きのセットとして保存し、ワンクリックで開き直せます。"
+  },
+  "tabSets": {
+    "message": "タブセット"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "savePinned": {
+    "message": "固定タブを保存"
+  },
+  "saveName_other": {
+    "message": "固定タブ $1 個の名前..."
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "pinFirst": {
+    "message": "先にタブを固定してください"
+  },
+  "search": {
+    "message": "名前またはリンクで検索"
+  },
+  "searchNone": {
+    "message": "一致するタブセットはありません"
+  },
+  "noSets": {
+    "message": "タブセットはまだありません。固定タブに名前を付けて保存してください。"
+  },
+  "emptyTitle": {
+    "message": "固定タブはまだありません"
+  },
+  "emptyText": {
+    "message": "タブを右クリックして「固定」を選び、ここに戻って最初のセットを保存してください。"
+  },
+  "tabs_other": {
+    "message": "タブ $1 個"
+  },
+  "autoload": {
+    "message": "自動"
+  },
+  "autoloadHint": {
+    "message": "ブラウザの起動時にこのセットを開きます。複数オンにできます。"
+  },
+  "drag": {
+    "message": "ドラッグして並べ替え"
+  },
+  "openReplace": {
+    "message": "開いて固定タブを置き換える"
+  },
+  "openKeep": {
+    "message": "固定タブを残して開く"
+  },
+  "update": {
+    "message": "現在の固定タブで更新"
+  },
+  "updateChanged": {
+    "message": "タブを固定したか閉じました。クリックするとこのセットを更新します。"
+  },
+  "updateAction": {
+    "message": "更新"
+  },
+  "edit": {
+    "message": "編集"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "replaced_other": {
+    "message": "未保存の固定タブ $1 個を置き換えました。"
+  },
+  "opened_other": {
+    "message": "タブを $1 個開きました"
+  },
+  "already_other": {
+    "message": "$1 個は固定済み"
+  },
+  "failed_other": {
+    "message": "タブ $1 個を開けませんでした"
+  },
+  "undo": {
+    "message": "元に戻す"
+  },
+  "dismiss": {
+    "message": "閉じる"
+  },
+  "editTitle": {
+    "message": "タブセットを編集"
+  },
+  "editHint": {
+    "message": "開いているタブは変わりません。"
+  },
+  "name": {
+    "message": "名前"
+  },
+  "color": {
+    "message": "色"
+  },
+  "color_none": {
+    "message": "色なし"
+  },
+  "color_red": {
+    "message": "赤"
+  },
+  "color_orange": {
+    "message": "オレンジ"
+  },
+  "color_yellow": {
+    "message": "黄"
+  },
+  "color_green": {
+    "message": "緑"
+  },
+  "color_blue": {
+    "message": "青"
+  },
+  "color_purple": {
+    "message": "紫"
+  },
+  "editTabs": {
+    "message": "タブ ($1)"
+  },
+  "link": {
+    "message": "リンク"
+  },
+  "addLink": {
+    "message": "リンクを追加"
+  },
+  "removeLink": {
+    "message": "リンクを削除"
+  },
+  "linkInvalid": {
+    "message": "有効なリンクを入力してください (例: https://example.com)"
+  },
+  "linkRequired": {
+    "message": "リンクを 1 つ以上追加してください。"
+  },
+  "nameRequired": {
+    "message": "名前を入力してください。"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "confirmDiscard": {
+    "message": "変更を破棄しますか?"
+  },
+  "discard": {
+    "message": "破棄"
+  },
+  "updateTitle": {
+    "message": "「$1」を更新しますか?"
+  },
+  "updateText": {
+    "message": "保存済みのタブ ($1) を、現在固定されているタブ ($2) に置き換えます。"
+  },
+  "updateMixedText": {
+    "message": "$2 のタブを含む、すべての固定タブ ($1) を保存します。"
+  },
+  "updatedName": {
+    "message": "「$1」を更新しました"
+  },
+  "deleteTitle": {
+    "message": "「$1」を削除しますか?"
+  },
+  "deleteText": {
+    "message": "保存済みのタブ ($1) が一覧から削除されます。開いているタブは閉じません。"
+  },
+  "replaceTitle": {
+    "message": "「$1」を置き換えますか?"
+  },
+  "replaceText": {
+    "message": "同じ名前のタブセットがあります。"
+  },
+  "overwrite": {
+    "message": "置き換える"
+  },
+  "nothingToSave": {
+    "message": "保存する固定タブがありません。"
+  },
+  "errorQuota": {
+    "message": "ブラウザの保存容量の上限を超えるため、このタブセットは保存されませんでした。タブを減らすか、使わないセットを削除してください。"
+  },
+  "errorSave": {
+    "message": "タブセットを保存できませんでした。もう一度お試しください。"
+  },
+  "theme": {
+    "message": "テーマ"
+  },
+  "system": {
+    "message": "システム"
+  },
+  "light": {
+    "message": "ライト"
+  },
+  "dark": {
+    "message": "ダーク"
+  },
+  "menu": {
+    "message": "メニュー"
+  },
+  "language": {
+    "message": "言語"
+  },
+  "browser": {
+    "message": "ブラウザ"
+  },
+  "useBrowserLanguage": {
+    "message": "ブラウザの言語を使う"
+  },
+  "exportSets": {
+    "message": "タブセットを書き出す"
+  },
+  "importSets": {
+    "message": "タブセットを読み込む"
+  },
+  "reportBug": {
+    "message": "問題を報告"
+  },
+  "exportNone": {
+    "message": "書き出すタブセットがありません。"
+  },
+  "exportFailed": {
+    "message": "タブセットを書き出せませんでした。もう一度お試しください。"
+  },
+  "importFailed": {
+    "message": "ファイルを読み込めませんでした。Pinned Tab Sets から書き出した JSON ファイルを選んでください。"
+  },
+  "importNone": {
+    "message": "読み込める有効なタブセットが見つかりませんでした。"
+  },
+  "imported_other": {
+    "message": "タブセットを $1 個読み込みました"
+  },
+  "existed_other": {
+    "message": "$1 個は既にあります"
+  },
+  "listReplaced_other": {
+    "message": "タブセット $1 個を置き換えました。"
+  },
+  "importAskTitle_other": {
+    "message": "タブセット $1 個を読み込む"
+  },
+  "importAskText_other": {
+    "message": "リストには既にタブセットが $1 個あります。"
+  },
+  "addToList": {
+    "message": "リストに追加"
+  },
+  "replaceList": {
+    "message": "リストを置き換える"
+  },
+  "conflictTitle_other": {
+    "message": "タブセット $1 個が既にあります"
+  },
+  "conflictText": {
+    "message": "このファイルでは内容が異なります: $1"
+  },
+  "keepBoth": {
+    "message": "両方残す"
+  },
+  "importTitle": {
+    "message": "タブセットを読み込む"
+  },
+  "importLead": {
+    "message": "Pinned Tab Sets から書き出した JSON ファイルを選んでください。"
+  },
+  "importSelect": {
+    "message": "ファイルを選択"
+  },
+  "importChoose": {
+    "message": "JSON ファイルを選ぶ..."
+  },
+  "importWarning": {
+    "message": "リストに既にタブセットがある場合は、追加するか、リストを置き換えるかを選べます。"
+  },
+  "importOnly": {
+    "message": "Pinned Tab Sets から書き出した JSON ファイルのみ使えます。"
+  },
+  "welcomeTitle": {
+    "message": "Pinned Tab Sets をインストールしていただきありがとうございます"
+  },
+  "welcomeLead": {
+    "message": "固定したタブを名前付きのセットとして保存し、ワンクリックで開き直せます。"
+  },
+  "welcomeStep1": {
+    "message": "まとめておきたいタブを固定する"
+  },
+  "welcomeStep1Text": {
+    "message": "タブを右クリックして「固定」を選びます。"
+  },
+  "welcomeStep2": {
+    "message": "ツールバーの Pinned Tab Sets ボタンをクリックする"
+  },
+  "welcomeStep2Text": {
+    "message": "固定タブに名前を付けて、セットとして保存します。あとはワンクリックで開けます。「自動」をオンにすると、ブラウザの起動時に開きます。"
+  },
+  "welcomeStep3": {
+    "message": "ボタンが見つかりませんか?"
+  },
+  "welcomeStep3Text": {
+    "message": "アドレスバーの近くにある拡張機能ボタン (パズルのピース) をクリックし、Pinned Tab Sets の横のピンをクリックします。"
+  },
+  "welcomeFooter": {
+    "message": "アカウントも追跡もありません。セットはブラウザに保存されます。"
+  }
+}

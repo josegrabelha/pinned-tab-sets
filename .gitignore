@@ -1,0 +1,7 @@
+#Directories
+deploy
+webpage
+archive
+
+#Files
+.DS_Store

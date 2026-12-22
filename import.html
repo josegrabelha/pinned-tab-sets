@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Pinned Tab Sets — Import</title>
+    <script src="js/theme.js"></script>
+    <link rel="stylesheet" href="css/main.css" />
+
+    <!-- Page-local styles to improve typography and spacing without touching your global CSS -->
+    <style>
+        :root {
+            --accent: #2196f3;
+            --text: var(--text-color, #101828);
+            --muted: var(--muted-text, #667085);
+            --border: var(--input-border, #d0d5dd);
+            --bg: var(--background-color, #fff);
+            --bg-soft: rgba(124, 58, 237, .06);
+        }
+
+        body {
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.45;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 12px 4px;
+        }
+
+        .hero-title {
+            font-size: clamp(1.5rem, 2.2vw + 1rem, 2rem);
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            margin: 0 0 4px;
+        }
+
+        .lede {
+            font-size: .95rem;
+            color: var(--muted);
+            margin: 0 0 18px;
+        }
+
+        .card {
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 18px;
+            background: var(--bg);
+        }
+
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0 0 8px;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+            margin: 10px 0 6px;
+        }
+
+        /* Label-as-button opens the native file picker (works in Firefox) */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 11px 16px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            cursor: pointer;
+            user-select: none;
+            text-decoration: none;
+            background: var(--bg);
+            color: var(--text);
+            font-size: 0.98rem;
+            transition: background-color .12s ease, border-color .12s ease, transform .02s ease;
+        }
+
+        .btn:hover {
+            border-color: var(--accent);
+            background: var(--bg-soft);
+        }
+
+        .btn:active {
+            transform: translateY(1px);
+        }
+
+        .btn.primary {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent);
+        }
+
+        .btn.primary:hover {
+            filter: brightness(1.04);
+        }
+
+
+        .help {
+            font-size: .94rem;
+            color: var(--muted);
+            /* margin-top: 8px; */
+        }
+
+        /* Visually hidden input (still actionable via label) */
+        #import_input {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            margin: -1px;
+            border: 0;
+            padding: 0;
+            clip: rect(0 0 0 0);
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body class="p-4">
+    <main class="container">
+        <header>
+            <h1 class="hero-title" data-i18n="importTitle">Pinned Tab Sets - Import tab sets</h1>
+            <p class="lede" data-i18n="importLead">Choose the JSON file you previously exported from Pinned Tab Sets.</p>
+        </header>
+
+        <section class="card" aria-labelledby="importTitle">
+            <h2 id="importTitle" class="section-title" data-i18n="importSelect">Select your file</h2>
+            <div class="actions">
+                <!-- Label opens the native file picker for the hidden input -->
+                <label for="import_input" id="chooseFile" class="btn primary" data-i18n="importChoose">Choose JSON file...</label>
+            </div>
+            <p class="help"><em data-i18n="importWarning">If your list already has tab sets, you can add these to it or replace it.</em></p>
+            <p class="help"><em data-i18n="importOnly">Only JSON files exported from Pinned Tab Sets are supported.</em></p>
+        </section>
+
+        <!-- Hidden input your existing code already listens to -->
+        <input type="file" id="import_input" accept="application/json" aria-label="Select JSON file to import" />
+    </main>
+
+    <script defer src="lib/sweetalert.min.js"></script>
+    <script type="module" src="js/import_page.js"></script>
+</body>
+
+</html>

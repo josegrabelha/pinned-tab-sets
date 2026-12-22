@@ -1,0 +1,344 @@
+{
+  "appDescription": {
+    "message": "Salva le schede bloccate in gruppi con un nome e riaprile con un clic."
+  },
+  "tabSets": {
+    "message": "Gruppi di schede"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "savePinned": {
+    "message": "Salva schede bloccate"
+  },
+  "saveName_one": {
+    "message": "Nome per $1 scheda bloccata..."
+  },
+  "saveName_other": {
+    "message": "Nome per $1 schede bloccate..."
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "pinFirst": {
+    "message": "Prima blocca alcune schede"
+  },
+  "search": {
+    "message": "Cerca per nome o link"
+  },
+  "searchNone": {
+    "message": "Nessun gruppo corrisponde alla ricerca"
+  },
+  "noSets": {
+    "message": "Ancora nessun gruppo. Dai un nome alle schede bloccate e salvale."
+  },
+  "emptyTitle": {
+    "message": "Ancora nessuna scheda bloccata"
+  },
+  "emptyText": {
+    "message": "Fai clic destro su una scheda e scegli “Blocca”, poi torna qui per salvare il tuo primo gruppo."
+  },
+  "tabs_one": {
+    "message": "$1 scheda"
+  },
+  "tabs_other": {
+    "message": "$1 schede"
+  },
+  "autoload": {
+    "message": "Auto"
+  },
+  "autoloadHint": {
+    "message": "Apri questo gruppo all’avvio del browser. Puoi attivarne più di uno."
+  },
+  "drag": {
+    "message": "Trascina per riordinare"
+  },
+  "openReplace": {
+    "message": "Apri e sostituisci le schede bloccate"
+  },
+  "openKeep": {
+    "message": "Apri e mantieni le schede bloccate"
+  },
+  "update": {
+    "message": "Aggiorna con le schede bloccate attuali"
+  },
+  "updateChanged": {
+    "message": "Hai bloccato o chiuso delle schede. Fai clic per aggiornare questo gruppo."
+  },
+  "updateAction": {
+    "message": "Aggiorna"
+  },
+  "edit": {
+    "message": "Modifica"
+  },
+  "delete": {
+    "message": "Elimina"
+  },
+  "replaced_one": {
+    "message": "$1 scheda non salvata è stata sostituita."
+  },
+  "replaced_other": {
+    "message": "$1 schede non salvate sono state sostituite."
+  },
+  "opened_one": {
+    "message": "$1 scheda aperta"
+  },
+  "opened_other": {
+    "message": "$1 schede aperte"
+  },
+  "already_one": {
+    "message": "$1 già bloccata"
+  },
+  "already_other": {
+    "message": "$1 già bloccate"
+  },
+  "failed_one": {
+    "message": "Impossibile aprire $1 scheda"
+  },
+  "failed_other": {
+    "message": "Impossibile aprire $1 schede"
+  },
+  "undo": {
+    "message": "Annulla"
+  },
+  "dismiss": {
+    "message": "Chiudi"
+  },
+  "editTitle": {
+    "message": "Modifica gruppo"
+  },
+  "editHint": {
+    "message": "Le schede aperte non cambiano."
+  },
+  "name": {
+    "message": "Nome"
+  },
+  "color": {
+    "message": "Colore"
+  },
+  "color_none": {
+    "message": "Nessun colore"
+  },
+  "color_red": {
+    "message": "Rosso"
+  },
+  "color_orange": {
+    "message": "Arancione"
+  },
+  "color_yellow": {
+    "message": "Giallo"
+  },
+  "color_green": {
+    "message": "Verde"
+  },
+  "color_blue": {
+    "message": "Blu"
+  },
+  "color_purple": {
+    "message": "Viola"
+  },
+  "editTabs": {
+    "message": "Schede ($1)"
+  },
+  "link": {
+    "message": "Link"
+  },
+  "addLink": {
+    "message": "Aggiungi link"
+  },
+  "removeLink": {
+    "message": "Rimuovi link"
+  },
+  "linkInvalid": {
+    "message": "Inserisci un link valido, ad esempio https://example.com"
+  },
+  "linkRequired": {
+    "message": "Aggiungi almeno un link."
+  },
+  "nameRequired": {
+    "message": "Inserisci un nome."
+  },
+  "back": {
+    "message": "Indietro"
+  },
+  "confirmDiscard": {
+    "message": "Annullare le modifiche?"
+  },
+  "discard": {
+    "message": "Non salvare"
+  },
+  "updateTitle": {
+    "message": "Aggiornare “$1”?"
+  },
+  "updateText": {
+    "message": "Le schede salvate ($1) saranno sostituite da quelle bloccate ora ($2)."
+  },
+  "updateMixedText": {
+    "message": "Vi saranno salvate tutte le schede bloccate ($1), comprese quelle di $2."
+  },
+  "updatedName": {
+    "message": "“$1” aggiornato"
+  },
+  "deleteTitle": {
+    "message": "Eliminare “$1”?"
+  },
+  "deleteText": {
+    "message": "Le schede salvate ($1) saranno rimosse dall’elenco. Le schede aperte non vengono chiuse."
+  },
+  "replaceTitle": {
+    "message": "Sostituire “$1”?"
+  },
+  "replaceText": {
+    "message": "Esiste già un gruppo con questo nome."
+  },
+  "overwrite": {
+    "message": "Sostituisci"
+  },
+  "nothingToSave": {
+    "message": "Non ci sono schede bloccate da salvare."
+  },
+  "errorQuota": {
+    "message": "Il gruppo non è stato salvato perché supera il limite di archiviazione del browser. Salva meno schede o elimina i gruppi che non usi più."
+  },
+  "errorSave": {
+    "message": "Impossibile salvare il gruppo. Riprova."
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Chiaro"
+  },
+  "dark": {
+    "message": "Scuro"
+  },
+  "menu": {
+    "message": "Menu"
+  },
+  "language": {
+    "message": "Lingua"
+  },
+  "browser": {
+    "message": "Browser"
+  },
+  "useBrowserLanguage": {
+    "message": "Usa la lingua del browser"
+  },
+  "exportSets": {
+    "message": "Esporta gruppi"
+  },
+  "importSets": {
+    "message": "Importa gruppi"
+  },
+  "reportBug": {
+    "message": "Segnala un problema"
+  },
+  "exportNone": {
+    "message": "Non ci sono gruppi da esportare."
+  },
+  "exportFailed": {
+    "message": "Impossibile esportare i gruppi. Riprova."
+  },
+  "importFailed": {
+    "message": "Impossibile importare il file. Scegli un file JSON esportato da Pinned Tab Sets."
+  },
+  "importNone": {
+    "message": "Nessun gruppo valido da importare."
+  },
+  "imported_one": {
+    "message": "$1 gruppo importato"
+  },
+  "imported_other": {
+    "message": "$1 gruppi importati"
+  },
+  "existed_one": {
+    "message": "$1 esisteva già"
+  },
+  "existed_other": {
+    "message": "$1 esistevano già"
+  },
+  "listReplaced_one": {
+    "message": "$1 gruppo è stato sostituito."
+  },
+  "listReplaced_other": {
+    "message": "$1 gruppi sono stati sostituiti."
+  },
+  "importAskTitle_one": {
+    "message": "Importa $1 gruppo"
+  },
+  "importAskTitle_other": {
+    "message": "Importa $1 gruppi"
+  },
+  "importAskText_one": {
+    "message": "Hai già $1 gruppo nell’elenco."
+  },
+  "importAskText_other": {
+    "message": "Hai già $1 gruppi nell’elenco."
+  },
+  "addToList": {
+    "message": "Aggiungi all’elenco"
+  },
+  "replaceList": {
+    "message": "Sostituisci elenco"
+  },
+  "conflictTitle_one": {
+    "message": "$1 gruppo esiste già"
+  },
+  "conflictTitle_other": {
+    "message": "$1 gruppi esistono già"
+  },
+  "conflictText": {
+    "message": "Diverso in questo file: $1."
+  },
+  "keepBoth": {
+    "message": "Mantieni entrambi"
+  },
+  "importTitle": {
+    "message": "Importa gruppi"
+  },
+  "importLead": {
+    "message": "Scegli il file JSON che hai esportato da Pinned Tab Sets."
+  },
+  "importSelect": {
+    "message": "Seleziona il file"
+  },
+  "importChoose": {
+    "message": "Scegli file JSON..."
+  },
+  "importWarning": {
+    "message": "Se l’elenco contiene già dei gruppi, potrai aggiungere questi o sostituirlo."
+  },
+  "importOnly": {
+    "message": "Sono supportati solo i file JSON esportati da Pinned Tab Sets."
+  },
+  "welcomeTitle": {
+    "message": "Grazie per aver installato Pinned Tab Sets"
+  },
+  "welcomeLead": {
+    "message": "Salva le schede bloccate in gruppi con un nome e riaprile con un clic."
+  },
+  "welcomeStep1": {
+    "message": "Blocca le schede da tenere insieme"
+  },
+  "welcomeStep1Text": {
+    "message": "Fai clic destro su una scheda e scegli “Blocca”."
+  },
+  "welcomeStep2": {
+    "message": "Fai clic sul pulsante Pinned Tab Sets nella barra degli strumenti"
+  },
+  "welcomeStep2Text": {
+    "message": "Dai un nome alle schede bloccate e salvale come gruppo. Poi apri il gruppo con un clic. Attiva Auto per aprirlo all’avvio del browser."
+  },
+  "welcomeStep3": {
+    "message": "Non vedi il pulsante?"
+  },
+  "welcomeStep3Text": {
+    "message": "Fai clic sul pulsante Estensioni (tessera di puzzle) vicino alla barra degli indirizzi, poi sulla puntina accanto a Pinned Tab Sets."
+  },
+  "welcomeFooter": {
+    "message": "Nessun account, nessun tracciamento. I tuoi gruppi sono conservati dal browser."
+  }
+}

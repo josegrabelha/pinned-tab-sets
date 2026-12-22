@@ -1,0 +1,344 @@
+{
+  "appDescription": {
+    "message": "Guarda tus pestañas fijadas en conjuntos con nombre y vuelve a abrirlas con un clic."
+  },
+  "tabSets": {
+    "message": "Conjuntos de pestañas"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "savePinned": {
+    "message": "Guardar pestañas fijadas"
+  },
+  "saveName_one": {
+    "message": "Nombre para $1 pestaña fijada..."
+  },
+  "saveName_other": {
+    "message": "Nombre para $1 pestañas fijadas..."
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "pinFirst": {
+    "message": "Primero fija algunas pestañas"
+  },
+  "search": {
+    "message": "Buscar por nombre o enlace"
+  },
+  "searchNone": {
+    "message": "Ningún conjunto coincide con la búsqueda"
+  },
+  "noSets": {
+    "message": "Aún no hay conjuntos. Ponles un nombre a tus pestañas fijadas y guárdalas."
+  },
+  "emptyTitle": {
+    "message": "Aún no hay pestañas fijadas"
+  },
+  "emptyText": {
+    "message": "Haz clic derecho en una pestaña y elige “Fijar”. Después vuelve aquí para guardar tu primer conjunto."
+  },
+  "tabs_one": {
+    "message": "$1 pestaña"
+  },
+  "tabs_other": {
+    "message": "$1 pestañas"
+  },
+  "autoload": {
+    "message": "Auto"
+  },
+  "autoloadHint": {
+    "message": "Abrir este conjunto al iniciar el navegador. Puedes activar más de uno."
+  },
+  "drag": {
+    "message": "Arrastra para reordenar"
+  },
+  "openReplace": {
+    "message": "Abrir y reemplazar las pestañas fijadas"
+  },
+  "openKeep": {
+    "message": "Abrir y mantener las pestañas fijadas"
+  },
+  "update": {
+    "message": "Actualizar con las pestañas fijadas actuales"
+  },
+  "updateChanged": {
+    "message": "Fijaste o cerraste pestañas. Haz clic para actualizar este conjunto."
+  },
+  "updateAction": {
+    "message": "Actualizar"
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "delete": {
+    "message": "Eliminar"
+  },
+  "replaced_one": {
+    "message": "Se reemplazó $1 pestaña sin guardar."
+  },
+  "replaced_other": {
+    "message": "Se reemplazaron $1 pestañas sin guardar."
+  },
+  "opened_one": {
+    "message": "$1 pestaña abierta"
+  },
+  "opened_other": {
+    "message": "$1 pestañas abiertas"
+  },
+  "already_one": {
+    "message": "$1 ya estaba fijada"
+  },
+  "already_other": {
+    "message": "$1 ya estaban fijadas"
+  },
+  "failed_one": {
+    "message": "No se pudo abrir $1 pestaña"
+  },
+  "failed_other": {
+    "message": "No se pudieron abrir $1 pestañas"
+  },
+  "undo": {
+    "message": "Deshacer"
+  },
+  "dismiss": {
+    "message": "Descartar"
+  },
+  "editTitle": {
+    "message": "Editar conjunto"
+  },
+  "editHint": {
+    "message": "Las pestañas abiertas no cambian."
+  },
+  "name": {
+    "message": "Nombre"
+  },
+  "color": {
+    "message": "Color"
+  },
+  "color_none": {
+    "message": "Sin color"
+  },
+  "color_red": {
+    "message": "Rojo"
+  },
+  "color_orange": {
+    "message": "Naranja"
+  },
+  "color_yellow": {
+    "message": "Amarillo"
+  },
+  "color_green": {
+    "message": "Verde"
+  },
+  "color_blue": {
+    "message": "Azul"
+  },
+  "color_purple": {
+    "message": "Morado"
+  },
+  "editTabs": {
+    "message": "Pestañas ($1)"
+  },
+  "link": {
+    "message": "Enlace"
+  },
+  "addLink": {
+    "message": "Añadir enlace"
+  },
+  "removeLink": {
+    "message": "Quitar enlace"
+  },
+  "linkInvalid": {
+    "message": "Escribe un enlace válido, como https://example.com"
+  },
+  "linkRequired": {
+    "message": "Añade al menos un enlace."
+  },
+  "nameRequired": {
+    "message": "Escribe un nombre."
+  },
+  "back": {
+    "message": "Volver"
+  },
+  "confirmDiscard": {
+    "message": "¿Descartar los cambios?"
+  },
+  "discard": {
+    "message": "Descartar"
+  },
+  "updateTitle": {
+    "message": "¿Actualizar “$1”?"
+  },
+  "updateText": {
+    "message": "Las pestañas guardadas ($1) se reemplazarán por las que están fijadas ahora ($2)."
+  },
+  "updateMixedText": {
+    "message": "Se guardarán en él todas las pestañas fijadas ($1), incluidas las de $2."
+  },
+  "updatedName": {
+    "message": "“$1” actualizado"
+  },
+  "deleteTitle": {
+    "message": "¿Eliminar “$1”?"
+  },
+  "deleteText": {
+    "message": "Las pestañas guardadas ($1) se quitarán de la lista. Las pestañas abiertas no se cierran."
+  },
+  "replaceTitle": {
+    "message": "¿Reemplazar “$1”?"
+  },
+  "replaceText": {
+    "message": "Ya existe un conjunto con este nombre."
+  },
+  "overwrite": {
+    "message": "Reemplazar"
+  },
+  "nothingToSave": {
+    "message": "No hay pestañas fijadas para guardar."
+  },
+  "errorQuota": {
+    "message": "El conjunto no se guardó porque supera el límite de almacenamiento del navegador. Guarda menos pestañas o elimina conjuntos que ya no uses."
+  },
+  "errorSave": {
+    "message": "No se pudo guardar el conjunto. Inténtalo de nuevo."
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Oscuro"
+  },
+  "menu": {
+    "message": "Menú"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "browser": {
+    "message": "Navegador"
+  },
+  "useBrowserLanguage": {
+    "message": "Usar el idioma del navegador"
+  },
+  "exportSets": {
+    "message": "Exportar conjuntos"
+  },
+  "importSets": {
+    "message": "Importar conjuntos"
+  },
+  "reportBug": {
+    "message": "Informar de un problema"
+  },
+  "exportNone": {
+    "message": "No hay conjuntos para exportar."
+  },
+  "exportFailed": {
+    "message": "No se pudieron exportar los conjuntos. Inténtalo de nuevo."
+  },
+  "importFailed": {
+    "message": "No se pudo importar el archivo. Elige un archivo JSON exportado desde Pinned Tab Sets."
+  },
+  "importNone": {
+    "message": "No se encontraron conjuntos válidos para importar."
+  },
+  "imported_one": {
+    "message": "$1 conjunto importado"
+  },
+  "imported_other": {
+    "message": "$1 conjuntos importados"
+  },
+  "existed_one": {
+    "message": "$1 ya existía"
+  },
+  "existed_other": {
+    "message": "$1 ya existían"
+  },
+  "listReplaced_one": {
+    "message": "Se reemplazó $1 conjunto."
+  },
+  "listReplaced_other": {
+    "message": "Se reemplazaron $1 conjuntos."
+  },
+  "importAskTitle_one": {
+    "message": "Importar $1 conjunto"
+  },
+  "importAskTitle_other": {
+    "message": "Importar $1 conjuntos"
+  },
+  "importAskText_one": {
+    "message": "Ya tienes $1 conjunto en la lista."
+  },
+  "importAskText_other": {
+    "message": "Ya tienes $1 conjuntos en la lista."
+  },
+  "addToList": {
+    "message": "Añadir a la lista"
+  },
+  "replaceList": {
+    "message": "Reemplazar la lista"
+  },
+  "conflictTitle_one": {
+    "message": "$1 conjunto ya existe"
+  },
+  "conflictTitle_other": {
+    "message": "$1 conjuntos ya existen"
+  },
+  "conflictText": {
+    "message": "Diferente en este archivo: $1."
+  },
+  "keepBoth": {
+    "message": "Conservar ambos"
+  },
+  "importTitle": {
+    "message": "Importar conjuntos"
+  },
+  "importLead": {
+    "message": "Elige el archivo JSON que exportaste desde Pinned Tab Sets."
+  },
+  "importSelect": {
+    "message": "Selecciona tu archivo"
+  },
+  "importChoose": {
+    "message": "Elegir archivo JSON..."
+  },
+  "importWarning": {
+    "message": "Si tu lista ya tiene conjuntos, podrás añadir estos o reemplazarla."
+  },
+  "importOnly": {
+    "message": "Solo se admiten archivos JSON exportados desde Pinned Tab Sets."
+  },
+  "welcomeTitle": {
+    "message": "Gracias por instalar Pinned Tab Sets"
+  },
+  "welcomeLead": {
+    "message": "Guarda tus pestañas fijadas en conjuntos con nombre y vuelve a abrirlas con un clic."
+  },
+  "welcomeStep1": {
+    "message": "Fija las pestañas que quieres mantener juntas"
+  },
+  "welcomeStep1Text": {
+    "message": "Haz clic derecho en una pestaña y elige “Fijar”."
+  },
+  "welcomeStep2": {
+    "message": "Haz clic en el botón de Pinned Tab Sets en la barra de herramientas"
+  },
+  "welcomeStep2Text": {
+    "message": "Ponles un nombre a tus pestañas fijadas y guárdalas como un conjunto. Después, abre el conjunto con un clic. Activa Auto para abrirlo al iniciar el navegador."
+  },
+  "welcomeStep3": {
+    "message": "¿No ves el botón?"
+  },
+  "welcomeStep3Text": {
+    "message": "Haz clic en el botón Extensiones (pieza de rompecabezas) junto a la barra de direcciones y luego en el pin al lado de Pinned Tab Sets."
+  },
+  "welcomeFooter": {
+    "message": "Sin cuentas ni rastreo. Tu navegador guarda tus conjuntos."
+  }
+}
